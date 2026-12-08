@@ -1,0 +1,1 @@
+var e=`/assets/recognizer.worker-BmWIsWK2.js`;export{e as default};
