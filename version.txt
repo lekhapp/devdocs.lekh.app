@@ -1,2 +1,2 @@
-githash: cdf39d8
-built:   2026-12-08T12:07:32+0530
+githash: 8fad497
+built:   2026-12-08T13:31:51+0530
