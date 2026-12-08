@@ -1,2 +1,2 @@
-githash: 4ecd1ae
-built:   2026-12-08T16:44:19+0530
+githash: 6f77ebe
+built:   2026-12-08T17:38:59+0530
