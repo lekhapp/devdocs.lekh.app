@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Let an AI assistant read and edit your boards through Lekh's MCP server.">
+<title>Lekh with AI assistants (MCP) - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="ai-mcp">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html" aria-current="page">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Lekh with AI assistants (MCP)</h1>
+    <p class="summary">Let an AI assistant read and edit your boards through Lekh's MCP server.</p>
+
+<p>An AI assistant such as Claude or ChatGPT can work on your Lekh boards for you. You connect it to
+Lekh once, then ask in your own words: &quot;summarise the retro board&quot;, &quot;move the Login bug card to
+Done&quot;, &quot;reply to Priya's comment and resolve it&quot;. The assistant works through Lekh's MCP server
+(MCP, the Model Context Protocol, is an open standard that lets assistants use apps on your
+behalf), and its changes are real, editable objects on the board, not a picture.</p>
+<h2 id="connect">Connect an assistant</h2>
+<p>The steps for each assistant (Claude, ChatGPT, Claude Code, Codex CLI, Cursor, VS Code and any
+other MCP client) are on one page: <a href="https://lekh.app/ai-diagramming.html" target="_blank" rel="noopener">Lekh's AI page</a>. It
+works on every Lekh plan, including free.</p>
+<p>In the app, <strong>AI &amp; MCP</strong> at the bottom of the side menu lists your <strong>Connected AI assistants</strong> and
+your <strong>Access tokens</strong>, and the <strong>Draw with AI</strong> card beside <strong>+</strong> in your documents shows how it
+works.</p>
+<h2 id="what-it-can-do">What an assistant can do</h2>
+<p>An assistant acts <strong>as you</strong>: it sees and changes only what your Lekh account can.</p>
+<h3 id="files-and-folders">Files and folders</h3>
+<ul>
+<li>Find, create, rename, move, duplicate, star and delete boards and folders, including your
+team's.</li>
+<li>Share a board with someone, when you ask it to.</li>
+</ul>
+<h3 id="read-a-board">Read a board</h3>
+<ul>
+<li>Explain what is on a board: shapes, connectors and text, on every page.</li>
+<li>See sticky notes with their colours, frames with their titles and what is inside them, grids,
+user cards, and the text of code and markdown blocks.</li>
+<li>Read mind maps and org charts as trees.</li>
+<li>Read polls (the question, the options and the totals), dot votes and their results, timers,
+kanban boards with their columns and task cards (assignees, priority, dates, tags), and banks.</li>
+<li>See which objects are locked.</li>
+<li>Look at a picture of the board, including free-hand drawing.</li>
+</ul>
+<h3 id="change-a-board">Change a board</h3>
+<ul>
+<li>Draw a diagram from a description: a flowchart, an architecture diagram, a mind map, an org
+chart, and more, with shapes from the Shape Library.</li>
+<li>Add, move, resize, restyle and delete shapes, connectors and text.</li>
+<li>Add sticky notes, change their colour, and place them in a frame; add and rename frames.</li>
+<li>Add grids, insert, delete, move and resize their rows and columns, and change their
+<strong>Grid properties</strong>.</li>
+<li>Add mind map branches, move and fold them; add people to an org chart.</li>
+<li>Add kanban cards and columns, move a card between columns, turn a sticky into a card, and set a
+task card's title, priority, dates, colour, estimate, tags and assignees.</li>
+<li>Set up a poll (question and options), reveal or close it; set up, start and end a dot vote; set,
+start, pause and reset a timer.</li>
+<li>Write and edit the text of code and markdown blocks, and change a code block's language.</li>
+<li>Lock and unlock objects.</li>
+</ul>
+<h3 id="comments">Comments</h3>
+<ul>
+<li>List the comment threads on a board and read them.</li>
+<li>Start a thread on an object, a page or a point, reply, resolve and reopen threads, and
+@mention people.</li>
+<li>Edit or delete its own messages; with edit access, delete a message or a whole thread.</li>
+</ul>
+<p>See <a href="comments.html">Comments</a> and <a href="mentions-inbox.html">@mentions, the inbox and e-mail</a> for how
+comments work in the app.</p>
+<h2 id="limits">What an assistant does not do</h2>
+<ul>
+<li><strong>It never answers a poll or votes for you.</strong> Your answers and votes are yours, and an
+assistant does not see who chose what, only the totals.</li>
+<li><strong>It does not draw or read free-hand drawing.</strong> It sees it only in a picture of the board.
+Before you ask it to edit a board with free-hand drawing, use <strong>Duplicate</strong> to keep a copy,
+because the drawing may be lost.</li>
+<li><strong>It does not change a locked object</strong> unless you want it to: it is told the object is locked
+and asks you, or unlocks it first when you said so (see <a href="locking.html">Locking objects</a>).</li>
+<li><strong>It works only on cloud boards</strong> (yours, your team's and those shared with you), not on
+on-device boards (see
+<a href="offline.html">On-device boards and working offline</a>).</li>
+<li><strong>It does not manage teams</strong> (inviting or removing people is for the team's administrator).</li>
+</ul>
+<p>Lekh's MCP server has a few limits of its own, for example on the size of a board. They are listed
+on <a href="https://lekh.app/ai-diagramming.html#limits" target="_blank" rel="noopener">Lekh's AI page</a> and apply only to assistants: in
+the app you keep working on any board as usual.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li><strong>Everyone sees its edits live.</strong> An assistant's change appears on every open copy of the board
+within a second, as if a person had made it. Your edits reach the assistant the next time it
+reads the board.</li>
+<li><strong>Undo does not undo an assistant's edits.</strong> They are not on anyone's undo stack. Ask the
+assistant to change them back, or change them yourself.</li>
+<li><strong>Typing together works.</strong> When an assistant edits a code block that someone is typing in, its
+text is merged into the live text.</li>
+<li><strong>Your role applies.</strong> With <strong>Commenter</strong> access an assistant can comment but not edit; with
+<strong>Viewer</strong> access it can read the board but sees no comments (see
+<a href="sharing.html">Sharing and roles</a>).</li>
+<li><strong>Its messages are marked.</strong> A comment an assistant writes shows your name followed by
+&quot;via&quot; and the assistant's name, for example &quot;Asha Rao · via Claude&quot;. The people you mention,
+and everyone in the thread, are notified as for any reply.</li>
+<li><strong>Assigning a card sends no notice.</strong> When an assistant assigns a task card, the person
+assigned is not notified; assigning from the app does notify them (see
+<a href="task-cards.html">Task cards and assignments</a>).</li>
+<li><strong>You stay in control.</strong> Disconnect an assistant or delete an access token at any time in
+<strong>AI &amp; MCP</strong>; it stops working within a minute. An access token can also be read only.</li>
+</ul>
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="export.html"><small>Previous</small>Export</a>
+      <a class="next" href="compatibility.html"><small>Next</small>Older app versions and newer boards</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

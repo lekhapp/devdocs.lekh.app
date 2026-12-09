@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Mention people with @, follow your notifications in the inbox and choose your e-mails.">
+<title>@mentions, the inbox and e-mail - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="mentions-inbox">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html" aria-current="page">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>@mentions, the inbox and e-mail</h1>
+    <p class="summary">Mention people with @, follow your notifications in the inbox and choose your e-mails.</p>
+
+<p>When someone mentions you in a comment, replies in a thread you are in, resolves your thread or
+assigns you a task card, Lekh tells you in two ways: a row in your <strong>inbox</strong> under the bell, and a
+line in an <strong>e-mail digest</strong> if you want one. Mentions, the inbox and the e-mails work on cloud boards
+for everyone who is signed in; they are free on every plan.</p>
+<h2 id="mention">Mention someone</h2>
+<ol>
+<li>In a comment or a reply (<a href="comments.html">Comments</a>), type @.</li>
+<li>A list opens under the text box with the people who can comment on this board: the owner, the
+people it is shared with as Editor or Commenter (on the board or its folder), and the members of
+the board's team. Each row shows the name and the e-mail (&quot;Asha Rao · <a href="mailto:asha@example.com" target="_blank" rel="noopener">asha@example.com</a>&quot;), because
+several people may share a name. You are not in the list.</li>
+<li>Keep typing to narrow the list: it searches names and e-mail addresses. Scroll down for more.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a person to pick them.</li>
+</ol>
+<div class="on-mouse">
+<p>↑ and ↓ move through the list; Enter or Tab picks the highlighted person; Escape closes the list and
+keeps your text.</p>
+</div>
+<p>The person shows as a highlighted <strong>@Name</strong> in your text and, once you send, in the message.</p>
+<ul>
+<li><strong>Viewers are never listed.</strong> If you mention someone who can no longer see comments (their access
+changed while you typed), the message is not sent, your text stays, and the thread says, for
+example, &quot;Asha Rao can't see comments on this board. Share it with them as Commenter or Editor
+first.&quot; Share the board with them (<a href="sharing.html">Sharing and roles</a>), then send again.</li>
+<li><strong>Limits.</strong> A message mentions at most 20 people. One person can mention at most 60 new people in
+an hour; after that Lekh says &quot;You have mentioned too many people in the last hour. Try again
+later.&quot;</li>
+<li>A mention of a person whose account has been deleted reads &quot;@Deleted user&quot;.</li>
+</ul>
+<h2 id="inbox">The bell and the inbox</h2>
+<p>The <strong>bell</strong> is in the top bar of the documents screen (where your boards are listed), left of your
+profile picture. A red badge shows how many notifications you have not read (up to 99, then &quot;99+&quot;).
+The count refreshes every minute, and at once when you come back to the app.</p>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> the bell to open the inbox. On a large screen it opens as a list under the bell; on a phone
+it opens as its own page, with the bell still at the top.</p>
+<div class="imgs"><figure><img src="img/mentions-inbox/inbox.webp" alt="The bell with a red unread badge and, under it, the Notifications list: Mark all as read, an unread row Bhavin Second mentioned you with the board name Project board and the start of the comment, and the Notification settings link" loading="lazy"></figure></div>
+<p>Each row says what happened, newest first:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Row</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;(name) mentioned you&quot;</td>
+<td>someone mentioned you in a comment</td>
+</tr>
+<tr>
+<td>&quot;(name) replied in a thread you're in&quot;</td>
+<td>a new reply in a thread you started or wrote in</td>
+</tr>
+<tr>
+<td>&quot;(name) resolved your thread&quot;</td>
+<td>someone else resolved a thread you started</td>
+</tr>
+<tr>
+<td>&quot;(name) assigned you a task: (title)&quot;</td>
+<td>someone added you to a task card</td>
+</tr>
+<tr>
+<td>&quot;(name) commented on your board&quot;</td>
+<td>any new comment on a board you own, only while <strong>Activity on my boards</strong> is on</td>
+</tr>
+</tbody>
+</table></div>
+<p>Under it are the board's name, the start of the comment, and the time. Unread rows are bold with a red
+dot.</p>
+<ul>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a row to open the board at that thread (or at the task card). The row is marked read.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Mark all as read</strong> to clear the badge.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Notification settings</strong> to choose your e-mails (<a href="#settings">below</a>).</li>
+<li>Opening a board's Comments panel also marks that board's rows read.</li>
+<li>If the comment's object has been deleted, the board opens with &quot;The object this comment was on has
+been deleted.&quot;; if the thread is gone, &quot;This comment is no longer available&quot;.</li>
+<li>Rows of a board you have lost access to drop out of the inbox.</li>
+</ul>
+<p>A message written by an AI assistant for someone shows &quot;(name) via MCP&quot; (<a href="ai-mcp.html">Lekh with AI
+assistants</a>).</p>
+<h2 id="assignments">Assignment notices</h2>
+<p>When someone adds you as an assignee of a task card (<a href="task-cards.html#notices">Task cards and
+assignments</a>), you get the row &quot;(name) assigned you a task: (title)&quot; with the
+board's name. Opening it opens the board on the card's page, brings the card into view and selects it.
+If the card is no longer on the board, the board opens with &quot;This task is no longer on the board.&quot;</p>
+<ul>
+<li>You get at most one notice an hour for the same card, so being removed and added again does not
+send a second one. Being removed sends nothing.</li>
+<li>A name typed by hand (someone without a Lekh account) gets no notice.</li>
+<li>When the person you assign cannot open the board, the card's popup says &quot;(name) can't see this
+board, so they weren't notified.&quot; The assignment is still made.</li>
+<li>An assignment made by an AI assistant sends no notice.</li>
+</ul>
+<h2 id="email">E-mail</h2>
+<p>Lekh does not send one e-mail per comment. It waits <strong>5 minutes</strong> after the first notification and
+then sends one <strong>digest</strong> with everything you have not read yet:</p>
+<ul>
+<li>one item: the subject is the item, for example &quot;Asha Rao mentioned you on Sprint board&quot;;</li>
+<li>several items: &quot;3 new comments on Lekh&quot;, with one line per item.</li>
+</ul>
+<p>Each item has a link, <strong>Open the comment</strong> or <strong>Open the task</strong>, that opens the board at that thread
+or card, like the inbox row. Nothing is mailed for a notification you have already read in the app.
+Resolved threads are never e-mailed. You get at most 30 digests a day.</p>
+<p>The e-mail's footer says &quot;You get this because of your notification settings in Lekh&quot; and links to
+them. There is no unsubscribe link: turn the e-mails off in your settings.</p>
+<h2 id="settings">Notification settings</h2>
+<p>Open the profile menu (your picture at the top right of the documents screen), choose <strong>My Account</strong>
+and scroll to <strong>Notifications</strong>. The inbox's <strong>Notification settings</strong> link and every e-mail's footer
+open the same place.</p>
+<div class="imgs"><figure><img src="img/mentions-inbox/notification-prefs.webp" alt="The Notifications section of My Account with four switches: Mentions, Replies and Assignments on, Activity on my boards off" loading="lazy"></figure></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Switch</th>
+<th>E-mails you when</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mentions</strong></td>
+<td>someone @mentions you in a comment</td>
+<td>on</td>
+</tr>
+<tr>
+<td><strong>Replies</strong></td>
+<td>a new reply arrives in a thread you started or wrote in</td>
+<td>on</td>
+</tr>
+<tr>
+<td><strong>Assignments</strong></td>
+<td>someone assigns you a task on a board</td>
+<td>on</td>
+</tr>
+<tr>
+<td><strong>Activity on my boards</strong></td>
+<td>any new comment arrives on a board you own</td>
+<td>off</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each switch is saved as soon as you <span class="on-touch">tap</span><span class="on-mouse">click</span> it; if it cannot be saved, it flips back and says
+&quot;Couldn't save. Try again.&quot;</p>
+<p>The switches choose your <strong>e-mails</strong> only. Mentions, replies, resolves and assignments always reach
+your inbox. <strong>Activity on my boards</strong> is the one exception: while it is off, other people's comments on
+your boards do not appear in your inbox either.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li><strong>Who is notified.</strong> You are never notified of your own actions. A viewer gets no comment
+notifications, because viewers see no comments.</li>
+<li><strong>On-device boards</strong> have no comments, mentions or inbox (<a href="offline.html">On-device boards and working
+offline</a>).</li>
+<li><strong>No bell?</strong> The bell and the Notifications settings need you to be signed in. When the comment
+service is switched off for maintenance they are hidden until it is back.</li>
+</ul>
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="comments.html"><small>Previous</small>Comments</a>
+      <a class="next" href="live-editing.html"><small>Next</small>Working together live</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

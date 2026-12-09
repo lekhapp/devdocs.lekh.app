@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Ask the board a question and collect answers with a poll.">
+<title>Polls - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="poll">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html" aria-current="page">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Polls</h1>
+    <p class="summary">Ask the board a question and collect answers with a poll.</p>
+<p><button type="button" class="video-btn" data-help-video="widget_poll" data-hosted="true" data-src="https://assets.lekh.app/help/videos/v1/widget_poll.mp4" data-captions="https://assets.lekh.app/help/videos/v1/widget_poll.json">Watch video: Using polls <span class="len">(0:49)</span></button></p>
+
+<h2 id="add-a-poll">Add it</h2>
+<p>Open <strong>Tools</strong> and <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Poll</strong> under <strong>Activities</strong>, or drag it to the spot you want. See
+<a href="tools-panel.html">The Tools panel</a>.</p>
+<p>The new poll has an empty question, drawn as &quot;Ask a question&quot;, and two options, <strong>Option 1</strong> and
+<strong>Option 2</strong>. Under the question a status line tells everyone how the poll works, for example
+&quot;Single choice · 0 answered · Results hidden&quot;.</p>
+<h2 id="use-it">Use it</h2>
+<h3 id="question-and-options">Write the question and the options</h3>
+<ol>
+<li><span class="on-touch">Double tap</span><span class="on-mouse">Double click</span> the question and type it. Press Escape, or <span class="on-touch">tap</span><span class="on-mouse">click</span> outside the poll, to finish.</li>
+<li><span class="on-touch">Double tap</span><span class="on-mouse">Double click</span> an option and type its text.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>+ Add option</strong> to add another one. It is named &quot;Option 3&quot; (the next number) and its text
+is ready for typing; leave it empty to keep that name.</li>
+</ol>
+<p>A poll has 2 to 10 options. At 10, <strong>+ Add option</strong> is dimmed. An option's text fits on one line;
+a longer one is cut with &quot;…&quot;. The question shows up to three lines.</p>
+<h3 id="move-or-delete-an-option">Move or delete an option</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> the <strong>⋯</strong> at the right end of an option, or <span class="on-touch">long press</span><span class="on-mouse">right click</span> the option, and choose:</p>
+<ul>
+<li><strong>Move up</strong> or <strong>Move down</strong> to change its place in the list;</li>
+<li><strong>Delete</strong> to remove it, with everyone's answers for it.</li>
+</ul>
+<p>Deleting the second-last option is refused with &quot;A poll has 2 to 10 options.&quot;</p>
+<h3 id="answer">Answer</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> an option to answer. A tick shows on your option and the status line counts you in
+&quot;1 answered&quot;.</p>
+<ul>
+<li><strong>Single choice</strong> (the default): <span class="on-touch">tap</span><span class="on-mouse">click</span> another option to move your answer there; <span class="on-touch">tap</span><span class="on-mouse">click</span> your
+answer again to take it back.</li>
+<li><strong>Multiple choice</strong>: each <span class="on-touch">tap</span><span class="on-mouse">click</span> ticks or unticks that option on its own.</li>
+</ul>
+<p>Everyone who can edit the board can answer, each with their own tick. Undo takes back only your own
+answer, never someone else's.</p>
+<h3 id="reveal">Show the results: Reveal</h3>
+<p>Until the results are shown, everyone sees only their own ticks and how many people answered. This
+keeps the first answers from swaying the rest.</p>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Reveal</strong> at the bottom of the poll to show the results to everyone: a bar behind each
+option, filled to its share, with the count and the percent of the people who answered. In a
+multiple-choice poll the percents can add up to more than 100. <span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Hide</strong> to hide them again.</p>
+<p>In a poll that is not anonymous, the results also show who answered: up to five names under each
+option, then &quot;+3&quot; for the rest. See <a href="#settings">Settings</a>.</p>
+<h3 id="close-and-reopen">Close and Reopen</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Close</strong> when you have enough answers. The results show to everyone, the options stay
+drawn with their counts, the ticks are dimmed, and a <span class="on-touch">tap</span><span class="on-mouse">click</span> on an option does nothing. The status
+line says &quot;Closed&quot; and the button becomes <strong>Reopen</strong>.</p>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Reopen</strong> to let people answer again.</p>
+<h3 id="reset-answers">Start again: Reset answers</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> the <strong>⋯</strong> at the bottom right of the poll and choose <strong>Reset answers</strong>. Lekh asks first
+(&quot;This clears everyone's answers.&quot;); <strong>Reset</strong> clears every answer, yours and everyone else's.</p>
+<h2 id="change-it">Change it</h2>
+<h3 id="settings">Settings</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> the <strong>⋯</strong> at the bottom right of the poll and choose <strong>Settings…</strong>. The form opens beside the
+poll:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Question</strong></td>
+<td>the question, as when you <span class="on-touch">double tap</span><span class="on-mouse">double click</span> it</td>
+</tr>
+<tr>
+<td><strong>Answers</strong></td>
+<td><strong>Single choice</strong> (one answer each) or <strong>Multiple choice</strong> (any number)</td>
+</tr>
+<tr>
+<td><strong>Anonymous</strong></td>
+<td>on (the default): no names are shown. Off: the results show who answered each option</td>
+</tr>
+<tr>
+<td><strong>Hide results until reveal</strong></td>
+<td>on (the default): results show only after <strong>Reveal</strong> or <strong>Close</strong>. Off: the bars and counts show all the time</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>OK</strong> to save; all the changes are one undo step. Close is not in the form: it is the
+<strong>Close</strong> button on the poll. The selection menu has no settings for a poll: use the poll's own
+<strong>⋯</strong>.</p>
+<p>Turning <strong>Anonymous</strong> back on forgets the names already collected. People who answered while the
+poll was anonymous are counted in the &quot;+N&quot; of a named poll, not by name.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li><strong>Locked poll.</strong> People can still answer, take back their answer (also with Undo), <strong>Reveal</strong>,
+<strong>Close</strong> and <strong>Reset answers</strong>. The question and the options cannot be edited, <strong>Settings…</strong> in
+the <strong>⋯</strong> menu is disabled and <strong>+ Add option</strong> is dimmed. See <a href="locking.html">Locking objects</a>.</li>
+<li><strong>Viewers and commenters</strong> see the poll and the results as its settings allow, but cannot answer:
+the buttons are dimmed and a <span class="on-touch">tap</span><span class="on-mouse">click</span> on an option does nothing. See <a href="sharing.html">Sharing and roles</a>.</li>
+<li><strong>Select and move.</strong> <span class="on-touch">Tap</span><span class="on-mouse">Click</span> the question, the status line or the poll's edge to select it; in
+<strong>Select</strong> mode, drag the edge to move it. A <span class="on-touch">tap</span><span class="on-mouse">click</span> on an option answers, it does not select. See
+<a href="input-modes.html#widgets">Widgets in every mode</a>.</li>
+<li><strong>Zoomed out</strong> below 50 %, the options and buttons do not respond: the poll can only be selected
+and moved. Zoom in to answer.</li>
+<li><strong>Any mode.</strong> Answering works in every mode, Pen and Smart Pen included. A Pen or Smart Pen stroke
+that starts on a poll draws nothing and shows &quot;Drawing on this tool is not allowed&quot;.</li>
+<li><strong>Offline</strong>, on an on-device board, a named poll shows your answer as &quot;You&quot;.</li>
+<li><strong>Search</strong> on the board finds the question and the option texts.</li>
+<li><strong>Exports</strong> show nobody's ticks, and the results only when everyone can see them: revealed,
+closed, or with <strong>Hide results until reveal</strong> off. See <a href="export.html">Export</a>.</li>
+<li><strong>AI assistants</strong> can write and change a poll, reveal and close it, but cannot answer it for
+anyone. See <a href="ai-mcp.html">Lekh with AI assistants</a>.</li>
+</ul>
+<h2 id="keys">Keys</h2>
+<p>With a poll selected, press Enter to reach its controls from the keyboard: Tab moves through the
+options, <strong>+ Add option</strong> and the buttons, and Enter or Space presses the one with the ring. Typing a
+letter with a poll selected does nothing.</p>
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="task-cards.html"><small>Previous</small>Task cards and assignments</a>
+      <a class="next" href="voting.html"><small>Next</small>Dot voting</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

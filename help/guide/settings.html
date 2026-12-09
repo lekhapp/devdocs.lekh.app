@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="The Settings panel: the page's size and background, pencil mode, connectors, light or dark, and how Lekh behaves as you draw.">
+<title>Board settings - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="settings">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html" aria-current="page">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Board settings</h1>
+    <p class="summary">The Settings panel: the page's size and background, pencil mode, connectors, light or dark, and how Lekh behaves as you draw.</p>
+
+<p>The <strong>Settings</strong> panel holds the settings of the board you are on and of Lekh on this device. Open
+it with the <strong>Settings</strong> button (the gear) in the top bar: on a large screen it is in the top left
+bar, after <strong>Pages</strong>; on a phone it is in the top right bar.</p>
+<div class="imgs"><figure><img src="img/settings/settings.webp" alt="The Settings panel open under the gear button: Canvas, Pencil, Connector, Screen Mode and Misc rows with arrows, then the Align Objects and Show Grid switches, both on, and the info button at the top" loading="lazy"></figure></div>
+<p>The panel lists, in order:</p>
+<ol>
+<li><strong>Canvas</strong>: the size, margin, orientation, scaling and background of the current page.</li>
+<li><strong>Pencil</strong>: pencil mode, where a pen is supported (see <a href="#pencil">Pencil</a>).</li>
+<li><strong>Connector</strong>: the line and arrowhead of new connections.</li>
+<li><strong>Screen Mode</strong>: light, dark or the system's choice.</li>
+<li><strong>Misc</strong>: drawing and text options.</li>
+<li><strong>Align Objects</strong> and <strong>Show Grid</strong>: two switches.</li>
+</ol>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a row with an arrow to open its screen, and the back arrow at the top to go back. The (i)
+button at the top of the panel opens this page.</p>
+<p>Two kinds of setting live here:</p>
+<ul>
+<li><strong>Canvas</strong>, <strong>Show Grid</strong> and the scaling are part of the <strong>board</strong>: everyone working on it sees
+the change, and <strong>Undo</strong> takes it back.</li>
+<li>Everything else is a setting of <strong>Lekh on this device</strong>: it applies to every board you open here,
+and to no one else.</li>
+</ul>
+<h2 id="canvas">Canvas</h2>
+<p><strong>Canvas</strong> sets the current page. Every page of a board has its own size, margin, orientation and
+background; a new page starts with those of the page you were on (see <a href="pages.html">Pages</a>).</p>
+<h3 id="page-size">Page Size</h3>
+<ul>
+<li><strong>Auto</strong>: the page grows to the right and down as you add to it.</li>
+<li><strong>Infinite</strong>: a canvas with no edge in any direction.</li>
+<li>A fixed paper size: <strong>A3</strong>, <strong>A4</strong>, <strong>A5</strong>, <strong>Letter</strong>, <strong>Legal</strong>, <strong>Executive</strong>, <strong>Tabloid</strong>,
+<strong>Folio</strong> or <strong>Statement</strong> (each shows its size in inches).</li>
+<li><strong>Custom</strong>: type your own <strong>Width</strong> and <strong>Height</strong> and choose the <strong>Unit</strong>: <strong>Point</strong>, <strong>Inch</strong> or
+<strong>CM</strong>.</li>
+</ul>
+<p>The current size has a tick.</p>
+<h3 id="margin-size">Margin Size</h3>
+<p>Draws a margin line inside the page edge. Set its <strong>Width</strong> and <strong>Height</strong> in <strong>Point</strong>, <strong>Inch</strong> or
+<strong>CM</strong>; a size of 0 hides the margin.</p>
+<h3 id="orientation">Orientation</h3>
+<p><strong>Landscape</strong> or <strong>Portrait</strong>, for a fixed-size page. An <strong>Auto</strong> or <strong>Infinite</strong> page has no
+orientation: the screen says &quot;Orientation change is not allowed for auto size or infinite canvas.&quot;</p>
+<h3 id="scaling">Scaling</h3>
+<p>Scaling maps the board's grid to real distances, for floor plans, layouts and other drawings to
+scale. Turn on <strong>Enable</strong>, then set:</p>
+<ul>
+<li><strong>Scaling Factor</strong>: with a factor of 1, the distance between two grid lines is 0.25 inch (unit
+<strong>Inch</strong>) or 0.5 cm (unit <strong>CM</strong>). A larger factor makes each grid step a larger distance.</li>
+<li><strong>Unit</strong>: <strong>Inch</strong> or <strong>CM</strong>.</li>
+</ul>
+<p><strong>Grid Size</strong> shows the distance one grid step stands for. With scaling on, the positions and sizes
+of shapes are shown in that unit instead of points. <strong>Learn about scaling</strong> explains it in the app.
+Scaling applies to the whole board, not one page.</p>
+<h3 id="background">Background</h3>
+<p>Picks the background colour of the current page.</p>
+<h2 id="pencil">Pencil</h2>
+<p><strong>Pencil</strong> sets pencil mode, for drawing with an Apple Pencil, an S Pen or another pen:</p>
+<ul>
+<li><strong>Pencil mode off</strong>: a finger and a pen both draw in <strong>Pen</strong> and <strong>Smart Pen</strong> mode.</li>
+<li><strong>Draw with pencil and scroll with finger touch</strong>: only the pen draws; a finger drag scrolls the
+board, and a tap still selects.</li>
+</ul>
+<p>The <strong>Pencil</strong> row shows on iPad, on Android and on the web; iPhone and the Mac have no pencil mode.
+The first time you draw with a pen, Lekh offers to turn pencil mode on. See
+<a href="touch-and-mouse.html#pencil-mode">Pencil mode</a> for what a finger and a pen each do.</p>
+<h2 id="connector">Connector</h2>
+<ul>
+<li><strong>Default Connector</strong>: the line the connect handles make: <strong>Curve</strong>, <strong>Straight</strong> or
+<strong>Orthogonal</strong> (an elbow line). Orthogonal is the default.</li>
+<li><strong>Default Arrow</strong>: the arrowhead at the end of a new connection, whether you drag it from a
+handle or draw it in Smart Draw: <strong>None</strong>, <strong>Regular</strong> or <strong>Solid</strong>. Solid is the default.</li>
+<li><strong>Show connection handles</strong>: shows the connect handles on a selected shape. On by default.</li>
+</ul>
+<p>See <a href="connecting.html">Connecting shapes and arrows</a> for drawing connections and changing one.</p>
+<h2 id="screen-mode">Screen Mode</h2>
+<ul>
+<li><strong>Same as system</strong>: the board and its tool bars are light or dark as your device is set.</li>
+<li><strong>Always light</strong>: always light.</li>
+<li><strong>Always dark</strong>: always dark.</li>
+</ul>
+<p>This help follows the same choice.</p>
+<h2 id="misc">Misc</h2>
+<p>The switches, from the top:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Recognize connections</strong></td>
+<td>Lets Smart Draw turn a line drawn between two shapes into a connection. On by default</td>
+</tr>
+<tr>
+<td><strong>Reduce resolution of inserted image</strong></td>
+<td>Scales a large image you insert down, so the board stays small and opens fast. On by default</td>
+</tr>
+<tr>
+<td><strong>Gap between shape and connection line</strong></td>
+<td>Leaves a small gap between a connection's end and the shape. On by default</td>
+</tr>
+<tr>
+<td><strong>Resize selected shape by zoom gesture</strong></td>
+<td>A pinch on a selected shape resizes it instead of zooming the board. Off by default</td>
+</tr>
+<tr>
+<td><strong>Show info button on canvas</strong></td>
+<td>Shows the (i) buttons: beside the current mode's tool, above a shape Smart Draw just recognised, and in the selection menu. On by default</td>
+</tr>
+<tr>
+<td><strong>Ink smoothing</strong></td>
+<td>Smooths the lines you draw with <strong>Pen</strong>. On by default</td>
+</tr>
+<tr>
+<td><strong>Prevent screen to turn off on inactivity</strong></td>
+<td>Keeps the screen on while a board is open. On iPhone, iPad and Android only. Off by default</td>
+</tr>
+</tbody>
+</table></div>
+<p>Below them:</p>
+<ul>
+<li><strong>Default font size</strong>: the size of text you add with a <span class="on-touch">double tap</span><span class="on-mouse">double click</span> on an empty spot, and of
+the text on shapes you draw in Smart Draw. It does not change shapes from the Shape Library. The
+default is 15; any size above 0 and below 1000 is taken.</li>
+<li><strong>Delete shape library download cache</strong>: most Shape Library shapes are downloaded the first
+time you use them. This deletes those copies; they download again when needed, so it is safe. Not
+on the web.</li>
+</ul>
+<h2 id="align-objects">Align Objects</h2>
+<p>With <strong>Align Objects</strong> on (the default), a shape you move snaps to the edges and centres of the
+shapes around it, with a dashed guide line, or else to the grid. Resizing snaps the size to the
+grid step, and rotating snaps in 5 degree steps. Turn it off to place shapes freely.</p>
+<h2 id="show-grid">Show Grid</h2>
+<p>Shows or hides the grid lines on the board. The grid is part of the board, so everyone sees the
+change. Press <strong>G</strong> to toggle it. It is not the same as a text grid or container grid widget (see
+<a href="grids.html">Text grids and Container grids</a>).</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>Viewers and commenters have no <strong>Settings</strong> button: only people who can edit a board change its
+settings.</li>
+<li>On a phone the <strong>Settings</strong> button is in the top right bar, next to <strong>Pages</strong>; the panel has the
+same rows.</li>
+<li>A setting of this device does not follow you to another device: set it there too.</li>
+</ul>
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="pages.html"><small>Previous</small>Pages</a>
+      <a class="next" href="tools-panel.html"><small>Next</small>The Tools panel</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

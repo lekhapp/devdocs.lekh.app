@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Save a board's pages as a PDF, JPEG, PNG or SVG file, or the whole board as a .lekh file.">
+<title>Export - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="export">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html" aria-current="page">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Export</h1>
+    <p class="summary">Save a board's pages as a PDF, JPEG, PNG or SVG file, or the whole board as a .lekh file.</p>
+
+<p>Export turns the pages of a board into files you can print, send or put in a document: one PDF, or
+one picture per page. <strong>LEKH</strong> saves the whole board as a <code>.lekh</code> file that Lekh can open again.</p>
+<h2 id="open">Open Export</h2>
+<p>On a board, open <strong>Board options</strong> (the menu by the board's name) and <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Export</strong>.</p>
+<div class="hb host-android">
+<p>On Android, <strong>Export</strong> first asks what to do with the files:</p>
+<ul>
+<li><strong>Save to gallery</strong>: saves the current page as a JPEG picture in your gallery at once, with your
+last <strong>Include Background</strong> choice.</li>
+<li><strong>Export</strong>: opens the Export screen; the files are saved where you choose.</li>
+<li><strong>Export and share</strong>: opens the Export screen; the files go to the app you share them with.</li>
+</ul>
+</div>
+<div class="imgs"><figure><img src="img/export/export-jpeg.webp" alt="The Export screen with JPEG chosen: the formats PDF, JPEG, PNG, SVG and LEKH, then the options Pages (All), Image Size (x1 to x4), Export Region (Drawing Area) and Include Background, and the Export button" loading="lazy"></figure></div>
+<p>Choose a <strong>Format</strong>, set the <strong>Options</strong> that format has, and <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Export</strong>. A progress bar
+shows while Lekh prepares the files; <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Cancel</strong> to stop.</p>
+<p>You can also export from the board list without opening a board: <span class="on-touch">tap</span><span class="on-mouse">click</span> a board's menu and
+choose <strong>Export</strong>. Exporting a <strong>folder</strong> this way exports every board in it. These exports always
+take every page of each board.</p>
+<h2 id="formats">Formats</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Format</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>PDF</strong></td>
+<td>One file. Each page you export is a page of the PDF. Best for printing. Text stays text you can select and search</td>
+</tr>
+<tr>
+<td><strong>JPEG</strong></td>
+<td>One picture per page, on a white background</td>
+</tr>
+<tr>
+<td><strong>PNG</strong></td>
+<td>One picture per page, transparent where nothing is drawn</td>
+</tr>
+<tr>
+<td><strong>SVG</strong></td>
+<td>One vector drawing per page, sharp at any size, for web pages and drawing apps</td>
+</tr>
+<tr>
+<td><strong>LEKH</strong></td>
+<td>The whole board as one <code>.lekh</code> file: every page, with nothing left out. It has no options</td>
+</tr>
+</tbody>
+</table></div>
+<p>To open a <code>.lekh</code> file again, <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>+</strong> in the board list and choose <strong>Upload Lekh file</strong> (a
+cloud board) or, under <strong>On Device</strong>, <strong>Import Lekh file</strong> (see
+<a href="offline.html">On-device boards and working offline</a>).</p>
+<h2 id="options">Options</h2>
+<p>Each format shows only the options it uses:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>PDF</th>
+<th>JPEG</th>
+<th>PNG</th>
+<th>SVG</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Pages</strong></td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>Image Size</strong></td>
+<td></td>
+<td>yes</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Export Region</strong></td>
+<td></td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>Include Background</strong></td>
+<td>yes</td>
+<td>yes</td>
+<td></td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="pages">Pages</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Pages</strong> and switch on the pages to export. It shows <strong>All</strong>, <strong>Multiple</strong> or the one page
+you chose. Every time you open Export it starts at <strong>All</strong>.</p>
+<h3 id="image-size">Image Size</h3>
+<p><strong>x1</strong>, <strong>x2</strong>, <strong>x3</strong> or <strong>x4</strong> makes a JPEG or PNG two, three or four times larger in each
+direction, for a sharper picture. A very large picture is made smaller to fit, and a message says
+so: &quot;Image was reduced to (width × height) to fit&quot;.</p>
+<h3 id="export-region">Export Region</h3>
+<ul>
+<li><strong>Drawing Area</strong>: just the part of the page that has something on it, with a margin around it.
+Set the margin in <strong>Padding Points</strong> (20 unless you change it).</li>
+<li><strong>Full Page</strong>: the whole page, empty parts included.</li>
+</ul>
+<p><strong>Full Page</strong> needs a page with a size: on an <strong>Infinite</strong> page Lekh always exports the drawing area.
+A PDF has no <strong>Export Region</strong> row: a page with a fixed or <strong>Auto</strong> size is exported as the whole
+page, and an <strong>Infinite</strong> page as its drawing area. To change a page's size, see
+<a href="settings.html#page-size">Page Size</a>.</p>
+<h3 id="include-background">Include Background</h3>
+<p>Switch it on to export the page's background colour or picture too. With it off, a JPEG is white
+behind the drawing, and a PDF and an SVG have no background. A PNG never has one.</p>
+<p>Lekh remembers the format and options you used last for your next export on this device (except
+<strong>Pages</strong>).</p>
+<h2 id="where-files-go">Where the files go</h2>
+<div class="hb host-web">
+<p>The browser downloads the file. Several files (one picture per page) come as one <code>.zip</code> file named
+after the board.</p>
+</div>
+<div class="hb host-ios">
+<p>The share sheet opens with every file: save them to Files, or send them to another app.</p>
+</div>
+<div class="hb host-mac">
+<p>A window opens to choose the folder to save the files in.</p>
+</div>
+<div class="hb host-android">
+<p><strong>Export</strong> asks where to save the file; <strong>Export and share</strong> opens the share menu. Several files come
+as one <code>.zip</code> file named after the board.</p>
+</div>
+<h2 id="whiteboard-objects">Whiteboard objects in an export</h2>
+<p>Every object is exported as it looks on the board:</p>
+<ul>
+<li>Sticky notes, frames, grids, mind maps, org charts, kanban boards, task cards, polls, votes,
+timers, and code and markdown blocks all draw as on screen, with their colours and styles.</li>
+<li>Code blocks keep their highlighting and their code font. In an SVG the spaces in code are kept, so
+the code stays lined up.</li>
+<li>A timer shows the time left at the moment you export.</li>
+<li>A poll shows nobody's ticks, and its results only when everyone can see them (see <a href="poll.html">Polls</a>).</li>
+<li>Branches you folded in a mind map or an org chart are left out, as on screen.</li>
+<li>An export always uses the board's light colours, even when Lekh is dark: an <strong>Auto</strong> code block is
+light.</li>
+</ul>
+<p>Some things are only shown on screen and are <strong>never exported</strong>:</p>
+<ul>
+<li>comment pins and threads (see <a href="comments.html">Comments</a>);</li>
+<li>the lock icon of a locked object (see <a href="locking.html">Locking objects</a>);</li>
+<li>the selection, its handles and the selection menu;</li>
+<li>the marks shown while you point at or drag something, and the vote chips;</li>
+<li>the background grid and the page's margin line.</li>
+</ul>
+<h3 id="frames">Frames</h3>
+<p>A frame is exported as part of its page: its white area, its border and its title above it, with
+everything inside it. Export works by page, not by frame.</p>
+<p>To get one frame on its own, give it a page of its own: select the frame and everything in it, cut
+them, then paste them on a new page (see <a href="pages.html">Pages</a>). Export that page with
+<strong>Export Region</strong> set to <strong>Drawing Area</strong>: the file is the frame, its title and the padding around
+it. The paper frames (A4, Letter) have that paper's proportions, so such a page prints neatly on that
+paper.</p>
+<h3 id="newer-objects">An object from a newer version</h3>
+<p>A board can hold an object added by a newer version of Lekh, which this version cannot draw. On the
+board and in every export it is a dashed box that says &quot;This app needs a newer version of Lekh&quot;,
+and everything else on the page is exported as usual. A <strong>LEKH</strong> export keeps the object whole, so
+a newer Lekh shows it again. See
+<a href="compatibility.html#newer-boards">Boards from a newer version</a>.</p>
+<h2 id="messages">Messages you may see</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;Nothing to export.&quot;</td>
+<td>The pages you chose have nothing on them, and <strong>Padding Points</strong> is 0</td>
+</tr>
+<tr>
+<td>&quot;Some images could not be loaded and were exported as placeholders.&quot;</td>
+<td>A picture on the board did not load in time; check your connection and export again</td>
+</tr>
+<tr>
+<td>&quot;Some text was exported as an image because its font was not available.&quot;</td>
+<td>The text looks right but cannot be selected</td>
+</tr>
+<tr>
+<td>&quot;Some text was exported as shapes, not as selectable text, because its font could not be embedded.&quot;</td>
+<td>PDF only: the text looks right but cannot be selected or searched</td>
+</tr>
+<tr>
+<td>&quot;Export limit reached&quot;</td>
+<td>On the free plan an on-device board can be exported five times. Sign in and upgrade for unlimited exports</td>
+</tr>
+</tbody>
+</table></div>
+<div class="hb host-web">
+<p>The first PDF export needs an internet connection. Offline before that, Lekh says &quot;PDF export needs
+a connection the first time. Please try again online.&quot;</p>
+</div>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li><strong>Everyone can export.</strong> Viewers and commenters have <strong>Export</strong> in <strong>Board options</strong> too (see
+<a href="sharing.html">Sharing and roles</a>).</li>
+<li><strong>An empty page</strong> gives a small empty picture (just the padding), or no file at all when
+<strong>Padding Points</strong> is 0; the other pages are exported as usual.</li>
+<li><strong>SVG and fonts.</strong> An SVG file names its fonts but does not carry them: it looks best on a computer
+that has them. Use PDF when the text must look the same everywhere.</li>
+<li><strong>A <code>.lekh</code> file with whiteboard objects</strong> opens only in this version of Lekh or a newer one (see
+<a href="compatibility.html">Older app versions and newer boards</a>).</li>
+</ul>
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="offline.html"><small>Previous</small>On-device boards and working offline</a>
+      <a class="next" href="ai-mcp.html"><small>Next</small>Lekh with AI assistants (MCP)</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

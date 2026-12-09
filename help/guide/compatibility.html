@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Why an older app may not open a board with whiteboard objects, and how to update.">
+<title>Older app versions and newer boards - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="compatibility">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html" aria-current="page">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Older app versions and newer boards</h1>
+    <p class="summary">Why an older app may not open a board with whiteboard objects, and how to update.</p>
+
+<p>Whiteboard objects need this version of Lekh or a newer one. A board that has them does not open
+in Lekh 3.7 or earlier, so everyone who works on it needs to update. Boards without them open in
+every version as before.</p>
+<h2 id="which-boards">Which boards need this version</h2>
+<p>A board needs this version once someone adds a whiteboard object to it: a
+<a href="sticky-notes.html">sticky note</a>, a mind map, an org chart, a kanban board, a task card, a poll, dot
+voting, a timer, a code block or a markdown block, for example.</p>
+<ul>
+<li>The change is for good. Deleting the whiteboard objects again, or undoing the step that added the
+first one, does not let an older app open the board.</li>
+<li>Boards you never add a whiteboard object to stay as they are and keep opening in older apps.</li>
+<li>A <code>.lekh</code> file saved or exported by this version opens only in this version or newer, whatever
+it holds.</li>
+<li>Locking a shape on its own does not change which apps can open the board. Lekh 3.7 does not show
+the lock.</li>
+</ul>
+<h2 id="older-app">What an older app shows</h2>
+<p>When Lekh 3.7 or earlier opens a board that has whiteboard objects, it shows no content and says:</p>
+<blockquote>
+<p>This board was updated by a newer version of Lekh. Please update the app to keep editing it.</p>
+</blockquote>
+<p>The same message appears while the board is open in the older app, as soon as someone using a newer
+version adds the first whiteboard object. From then on the older app receives no more changes to
+that board. <strong>Reload</strong> tries again and <strong>Go Back</strong> returns to your boards. Every other board keeps
+opening as usual.</p>
+<p>A <code>.lekh</code> file saved by this version, opened in an older app, says:</p>
+<blockquote>
+<p>This board was made with a newer version of Lekh. Please update the app to open it.</p>
+</blockquote>
+<h2 id="update">Update Lekh</h2>
+<div class="hb host-ios">
+<p>Update Lekh from the App Store on your iPhone or iPad, then open the board again.</p>
+</div>
+<div class="hb host-mac">
+<p>Update Lekh from the Mac App Store, then open the board again.</p>
+</div>
+<div class="hb host-android">
+<p>Update Lekh from Google Play, then open the board again.</p>
+</div>
+<div class="hb host-web">
+<p>Lekh on the web is always the newest version. If a tab you opened before an update shows the
+message, <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Reload</strong> (or reload the page) to get the newest version.</p>
+</div>
+<p>This version needs iOS 17, iPadOS 17 or macOS 14 or newer on Apple devices, and Android 11 or newer
+with Android System WebView 112 or newer on Android.</p>
+<h2 id="webview">Android System WebView</h2>
+<p>Lekh on Android draws through Android System WebView. If the device has an older WebView, Lekh
+opens the <strong>Update Android System WebView</strong> screen instead of your boards:</p>
+<blockquote>
+<p>Lekh needs Android System WebView version 112 or newer. This device has version (number).</p>
+</blockquote>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Update</strong> to open Android System WebView in Google Play and update it there. When you come
+back, Lekh starts as usual. Android System WebView updates through Google Play, so the device itself
+does not need to change.</p>
+<h2 id="newer-boards">Boards from a newer version</h2>
+<p>Later versions can add new kinds of whiteboard objects. This version still opens those boards:</p>
+<ul>
+<li>An object it does not know is drawn as a dashed box that reads <strong>This app needs a newer version of
+Lekh</strong>. You can move it, but not edit what is in it. Lekh keeps its contents exactly as they were,
+so people with the newer version lose nothing.</li>
+<li>An object saved by a newer version of its app can be seen but not edited here: update Lekh to
+edit it.</li>
+<li>Everything else on the board works as usual.</li>
+</ul>
+<p>If a board needs a much newer version, this app says <strong>This board was made with a newer version of
+Lekh. Please update the app to open it.</strong> Update Lekh as above.</p>
+<div class="note">
+<p>Working on a board with others? Ask everyone to update before you add the first whiteboard object,
+so nobody is locked out in the middle of a session.</p>
+</div>
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="ai-mcp.html"><small>Previous</small>Lekh with AI assistants (MCP)</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

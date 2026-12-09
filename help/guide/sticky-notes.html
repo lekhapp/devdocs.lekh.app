@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Add sticky notes, change their colour and add the next one with a key.">
+<title>Sticky notes - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="sticky-notes">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html" aria-current="page">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Sticky notes</h1>
+    <p class="summary">Add sticky notes, change their colour and add the next one with a key.</p>
+<p><button type="button" class="video-btn" data-help-video="widget_sticky" data-hosted="true" data-src="https://assets.lekh.app/help/videos/v1/widget_sticky.mp4" data-captions="https://assets.lekh.app/help/videos/v1/widget_sticky.json">Watch video: Using sticky notes <span class="len">(0:51)</span></button></p>
+
+<h2 id="add-a-sticky">Add it</h2>
+<p>The <strong>Sticky note</strong> button sits in the tool bar, after <strong>Add Text</strong>. When the tool bar has no room
+for it, it is in the expander at the end of the tool bar.</p>
+<div class="on-mouse">
+<ol>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Sticky note</strong>. The sticky palette opens beside the button: 12 colours in 4 rows of 3,
+with the current colour ticked. Nothing is placed yet; <span class="on-touch">tap</span><span class="on-mouse">click</span> the button again to close it.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a colour. A sticky of that colour is placed in the middle of the free part of the view,
+selected, with its text editor open, so you can start typing at once. The palette closes and the
+colour becomes the current one.</li>
+</ol>
+<p>In a narrow window, or when you open <strong>Sticky note</strong> from the expander, a strip of the 12 colours
+opens at the bottom instead of the palette. It stays open, so each <span class="on-touch">tap</span><span class="on-mouse">click</span> on a colour adds another
+sticky, until you close it with its <strong>X</strong>.</p>
+</div>
+<div class="on-touch">
+<ol>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Sticky note</strong>. On a large screen the sticky palette opens beside the button: 12 colours
+in 4 rows of 3. On a phone a strip of the 12 colours opens above the tool bar instead; swipe it
+sideways to reach the rest (in landscape all 12 fit). Nothing is placed yet.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a colour. A sticky of that colour is placed in the middle of the free part of the view and
+selected, and that colour becomes the current one. No keyboard opens; <span class="on-touch">double tap</span><span class="on-mouse">double click</span> the sticky to
+type on it. The palette closes; the phone strip stays open, so each <span class="on-touch">tap</span><span class="on-mouse">click</span> on a colour adds
+another sticky, until you close it with its <strong>X</strong>, pick another tool or open the Shape Library or
+Tools.</li>
+</ol>
+</div>
+<p>To put a sticky exactly where you want it:</p>
+<ul>
+<li><strong>Drag the Sticky note button</strong> to the board: a sticky of the current colour lands where you let go.</li>
+<li><strong>Drag a colour</strong> out of the palette or strip: a sticky of that colour lands where you let go, and
+that colour becomes the current one. Let go over the tool bar to cancel.</li>
+<li><span class="on-touch">Long press</span><span class="on-mouse">Right click</span> empty canvas and choose <strong>Add Sticky</strong>: a sticky of the current colour is placed
+there.</li>
+</ul>
+<div class="on-touch">
+<p>On the phone strip, press a colour for a moment before you move, or the strip scrolls instead.</p>
+</div>
+<p>Each sticky you add is one undo step.</p>
+<h2 id="use-it">Use it</h2>
+<h3 id="type-on-a-sticky">Type on a sticky</h3>
+<ul>
+<li>Type straight away on a new sticky, or <span class="on-touch">double tap</span><span class="on-mouse">double click</span> any sticky to edit its text.</li>
+<li>The text always fits. A sticky keeps its size, and as you type the text shrinks so all of it fits
+the note; delete text and it grows back. It shrinks down to 8 pt; past that the text is cut at the
+last line that fits and a small &quot;…&quot; shows in the bottom-right corner.</li>
+<li>The text looks the same at every zoom and on every device, and the editor shows it at the size it
+will have on the note.</li>
+<li>Press Escape, or <span class="on-touch">tap</span><span class="on-mouse">click</span> outside the sticky, to finish.</li>
+</ul>
+<p>With a keyboard, select a sticky and press Enter to edit its text, or just start typing: the editor
+opens and your letter is added at the end of the text. Keys with <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> or <span class="on-apple">Option</span><span class="on-other">Alt</span> stay shortcuts.</p>
+<h3 id="next-sticky">Add the next sticky</h3>
+<p>Select a sticky and press <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Enter. A new, empty sticky of the same colour, shape and size is
+placed to its right (a step further when that spot is taken), selected, with its editor open. Type,
+then press <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Enter again for the one after it.</p>
+<div class="on-touch">
+<p>Without a keyboard, <span class="on-touch">tap</span><span class="on-mouse">click</span> a colour in the palette or strip again, or drag the <strong>Sticky note</strong>
+button.</p>
+</div>
+<h3 id="connect-stickies">Connect stickies</h3>
+<p>A sticky is a shape you can connect. Select it and drag one of the round handles in the middle of
+its sides to another sticky or shape: a connector joins them and stays attached when either moves.
+Drag a handle to empty canvas to pick a shape to add there. Stickies have no &quot;+&quot; handles. See
+<a href="connecting.html">Connecting shapes and arrows</a>.</p>
+<h2 id="change-it">Change it</h2>
+<h3 id="sticky-color">Sticky Color</h3>
+<p>Select one or more stickies, <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Sticky Color</strong> in the selection menu and pick one of the 12
+colours. All the selected stickies change together, in one undo step. A sticky has no <strong>Fill</strong>: its
+colour always comes from <strong>Sticky Color</strong>.</p>
+<p>The 12 colours are yellow, orange, red, pink, violet, grey, blue, light blue, teal, green, light
+green and white.</p>
+<h3 id="text-and-border">Text and border</h3>
+<ul>
+<li><strong>Text Style</strong> and <strong>Text Color</strong> work as on any shape. The text size you set is the largest the
+text gets; long text still shrinks to fit.</li>
+<li>Every sticky has a thin border, so stickies that overlap stay easy to tell apart. A line colour
+set in <strong>Line Style</strong> replaces that border.</li>
+</ul>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li><strong>Lock</strong> in the selection menu keeps a sticky in place. See <a href="locking.html">Locking objects</a>.</li>
+<li>Viewers and commenters cannot add or change stickies. See <a href="sharing.html">Sharing and roles</a>.</li>
+<li>A sticky dropped on a kanban column becomes a task card, and one dropped on a mind-map node joins
+the map. See <a href="kanban.html">Kanban boards</a> and <a href="mind-maps.html">Mind maps</a>.</li>
+<li>For a workshop, a sticky bank hands out stickies by dragging. See
+<a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a>.</li>
+<li>In the Lekh app on a touch screen, after three stickies added with a colour <span class="on-touch">tap</span><span class="on-mouse">click</span> (and none yet
+dragged from the <strong>Sticky note</strong> button), a hint shows once: &quot;Drag the sticky button to place a
+note where you want it&quot;.</li>
+</ul>
+<h2 id="keys">Keys</h2>
+<div class="table-wrap"><table class="shortcuts" data-group="Sticky note">
+<thead><tr><th>Keys</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><kbd><span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Enter</kbd></td><td>Add the next sticky to the right</td></tr>
+</tbody></table></div>
+
+<p>Typing on a selected sticky follows the type-to-edit keys:</p>
+<div class="table-wrap"><table class="shortcuts" data-group="Type-to-edit">
+<thead><tr><th>Keys</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><kbd>Any letter, digit or symbol</kbd></td><td>Start editing its text; the character is added at the end</td></tr>
+<tr><td><kbd>V, H, P, S, E, T, G, C</kbd></td><td>Type that letter instead of switching tools</td></tr>
+<tr><td><kbd>Enter</kbd></td><td>Edit the text</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Clear the selection</td></tr>
+<tr><td><kbd>A widget's own keys</kbd></td><td>Win over typing (Space on a mind-map node collapses it)</td></tr>
+</tbody></table></div>
+
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="tools-panel.html"><small>Previous</small>The Tools panel</a>
+      <a class="next" href="banks.html"><small>Next</small>Sticky banks, story points, T-shirt sizes and tokens</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

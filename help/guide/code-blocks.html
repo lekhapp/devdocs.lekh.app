@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Write and share code on the board with syntax highlighting, and edit it live with others.">
+<title>Code blocks - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="code-blocks">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html" aria-current="page">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Code blocks</h1>
+    <p class="summary">Write and share code on the board with syntax highlighting, and edit it live with others.</p>
+<p><button type="button" class="video-btn" data-help-video="widget_code" data-hosted="true" data-src="https://assets.lekh.app/help/videos/v1/widget_code.mp4" data-captions="https://assets.lekh.app/help/videos/v1/widget_code.json">Watch video: Using code blocks <span class="len">(0:42)</span></button></p>
+
+<h2 id="add-a-code-block">Add it</h2>
+<p>Open <strong>Tools</strong> and <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Code block</strong> under <strong>Content</strong>, or drag it onto the board. See
+<a href="tools-panel.html">The Tools panel</a>.</p>
+<p>A new code block is placed in the middle of the free part of the view, 560 units wide, set to
+<strong>TypeScript</strong> with line numbers on, and its editor opens at once, so you can start typing.</p>
+<p>A code block is a rounded panel of monospace code coloured by its language, with line numbers on
+the left and the language's name at the top right. Its height always follows the code.</p>
+<h2 id="use-it">Use it</h2>
+<h3 id="edit">Edit the code</h3>
+<div class="on-mouse">
+<p><span class="on-touch">Double tap</span><span class="on-mouse">Double click</span> the block to open the editor with the caret where you clicked. With the block
+selected you can also press Enter, or just start typing: the editor opens and your letter is added
+at the end of the code.</p>
+</div>
+<div class="on-touch">
+<p><span class="on-touch">Double tap</span><span class="on-mouse">Double click</span> the block to open the editor with the caret where you tapped. The keyboard opens and
+the board moves so the line you are typing on stays above it.</p>
+</div>
+<p>In the editor:</p>
+<ul>
+<li>Enter starts a new line with the same indent as the one above.</li>
+<li>Tab indents and Shift + Tab outdents.</li>
+<li><span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Z and <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Shift + Z undo and redo <strong>your own typing only</strong>, never what someone else
+typed in the same block.</li>
+<li>Press Escape, or <span class="on-touch">tap</span><span class="on-mouse">click</span> outside the block, to close the editor.</li>
+</ul>
+<p>Everything you typed while the editor was open is one undo step on the board.</p>
+<div class="on-touch">
+<h3 id="editing-strip">The editing strip</h3>
+<p>While the editor is open, a strip above the keyboard has <strong>Tab</strong>, <strong>⇤ Tab</strong> (outdent), <strong>Undo</strong>,
+<strong>Redo</strong> and <strong>Done</strong>. <strong>Undo</strong> and <strong>Redo</strong> work on your own typing only. <span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Done</strong>, or
+outside the block, to close the editor.</p>
+</div>
+<h3 id="select-and-move">Select and move it</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> the block to select it, and drag it to move it. A selected code block shows round
+connect handles on its sides, so you can connect it to shapes, sticky notes and other
+blocks; see <a href="connecting.html#what-connects">Connecting shapes and arrows</a>.</p>
+<h2 id="change-it">Change it</h2>
+<p>Select the block. Its selection menu has the code block's settings: <strong>Language</strong>, <strong>Theme</strong>,
+<strong>Line Numbers</strong>, <strong>Wrap</strong> and <strong>Font Size</strong>, after <strong>Delete</strong> and <strong>Duplicate</strong>. When the menu has
+no room for all of them (on a phone), the rest are under <strong>More</strong> at its end. Each change is one
+undo step.</p>
+<h3 id="language">Language</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Language</strong> and pick one from the list, or type in the <strong>Filter</strong> field at the top to find
+it. The current language is ticked.
+The list: Plain text, JavaScript, TypeScript, JSX, TSX, JSON, HTML, CSS, XML, Markdown, Python,
+Java, Kotlin, Swift, C, C++, C#, Go, Rust, Ruby, PHP, SQL, Shell, Dockerfile, Diff and GraphQL.</p>
+<p>The code is coloured for that language and the label at the top right shows its name. <strong>Plain text</strong>
+is never coloured.</p>
+<h3 id="theme">Theme</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Theme</strong> and pick <strong>Auto</strong>, <strong>Light</strong> or <strong>Dark</strong>. <strong>Auto</strong> follows each person's own app
+theme, so the block is light for one person and dark for another; <strong>Light</strong> and <strong>Dark</strong> look the
+same for everyone. In an export an <strong>Auto</strong> block is light.</p>
+<h3 id="line-numbers-and-wrap">Line Numbers and Wrap</h3>
+<ul>
+<li><strong>Line Numbers</strong> shows or hides the numbers down the left side. It is on for a new block.</li>
+<li><strong>Wrap</strong> breaks long lines so all the code shows inside the block, and the block grows taller.
+With <strong>Wrap</strong> off (the default), a long line is cut at the block's right edge; make the block
+wider or turn <strong>Wrap</strong> on to see the rest.</li>
+</ul>
+<p>Both are highlighted in the menu while they are on, and ticked when they are under <strong>More</strong>.</p>
+<h3 id="font-size">Font Size</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Font Size</strong> and pick 12, 14, 16, 20 or 24. A new block uses 14. The block's height
+follows the new size.</p>
+<h3 id="width">Width</h3>
+<p>Drag one of the square corner handles of the selected block to make it wider or narrower (at least
+160 units wide). The round handles in the middle of the sides start a connector, not a resize. There
+is no way to set the height: it always fits the code.</p>
+<p>On a phone a new block is often wider than the screen. Zoom out to see all of it, or make it
+narrower and turn on <strong>Wrap</strong>.</p>
+<div class="note">
+<p>The Language, Theme and Font Size lists open beside the menu when there is room, and in the middle
+of the screen with a close button when there is not (usually on a phone). Arrow keys, Enter and
+Escape work in them.</p>
+</div>
+<h2 id="live-editing">Work on code together</h2>
+<p>Several people can type in the same code block at once. While you have the editor open you see the
+others' typing appear as they type, each with a coloured caret and their name. When nobody else has
+it open, the block on your screen catches up within a couple of seconds of the last keystroke.</p>
+<p>If someone deletes the block while you are editing it, your editor closes with &quot;This block no
+longer exists.&quot;. When they undo the delete, the block comes back with its last saved text.</p>
+<p>See <a href="live-editing.html">Working together live</a>.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li><strong>Viewers and commenters</strong> can open the block to watch others type, with the carets, but cannot
+change the code or its settings: <span class="on-touch">double tap</span><span class="on-mouse">double click</span> the block and Lekh says &quot;You can view this block but not edit it.&quot;. See
+<a href="sharing.html#roles">Sharing and roles</a>.</li>
+<li><strong>A locked block</strong> opens the same read-only view for everyone, and its settings are greyed out.
+See <a href="locking.html">Locking objects</a>.</li>
+<li><strong>Zoomed out</strong>, the lines are drawn as coloured bars so a board full of code stays quick; zoom in
+to read them.</li>
+<li>A block holds at most 100,000 characters.</li>
+<li>Pasting code onto the board does not make a code block: add the block first, then paste into its
+editor.</li>
+<li><strong>Offline</strong>, a code block on an on-device board works as usual, without others' live typing. The
+colouring for each language is downloaded the first time it is needed: offline, switching to a
+language whose colouring has not been downloaded yet shows the code uncoloured until you are back
+online. See
+<a href="offline.html">On-device boards and working offline</a>.</li>
+<li>A board search finds words inside code blocks.</li>
+</ul>
+<h2 id="keys">Keys</h2>
+<div class="table-wrap"><table class="shortcuts" data-group="Code block">
+<thead><tr><th>Keys</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><kbd>Enter</kbd></td><td>Open the editor (block selected)</td></tr>
+<tr><td><kbd>Tab / Shift + Tab</kbd></td><td>Indent / outdent (in the editor)</td></tr>
+<tr><td><kbd><span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Z, <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Shift + Z</kbd></td><td>Undo / redo your own typing</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Close the editor</td></tr>
+<tr><td><kbd>Esc, then Tab</kbd></td><td>Move focus out of the editor</td></tr>
+</tbody></table></div>
+
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="timer.html"><small>Previous</small>Timer</a>
+      <a class="next" href="markdown-blocks.html"><small>Next</small>Markdown blocks</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

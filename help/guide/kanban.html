@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Track work on a kanban board: add cards, move them between columns and set WIP limits.">
+<title>Kanban boards - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="kanban">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html" aria-current="page">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Kanban boards</h1>
+    <p class="summary">Track work on a kanban board: add cards, move them between columns and set WIP limits.</p>
+<p><button type="button" class="video-btn" data-help-video="widget_kanban" data-hosted="true" data-src="https://assets.lekh.app/help/videos/v1/widget_kanban.mp4" data-captions="https://assets.lekh.app/help/videos/v1/widget_kanban.json">Watch video: Using the kanban <span class="len">(1:00)</span></button></p>
+
+<p>A kanban holds <a href="task-cards.html">task cards</a> in columns. Each card is an object of its own on the
+board: the kanban keeps which card is in which column, and in what order.</p>
+<h2 id="add-a-kanban">Add it</h2>
+<p>Open <strong>Tools</strong> on the tool bar and find <strong>Kanban</strong> under <strong>Planning</strong>.</p>
+<ul>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Kanban</strong> to add it in the middle of the part of the board you can see.</li>
+<li>Or drag <strong>Kanban</strong> onto the board to put it where you let go.</li>
+</ul>
+<div class="on-touch">
+<p>To drag it, long press <strong>Kanban</strong> until it lifts, then drag.</p>
+</div>
+<p>A new kanban is titled &quot;Kanban&quot; and has three empty columns: <strong>To do</strong>, <strong>Doing</strong> and <strong>Done</strong>. It is
+selected, and <strong>Undo</strong> takes it away in one step. See <a href="tools-panel.html">The Tools panel</a> for more ways
+to add tools.</p>
+<h2 id="use-it">Use it</h2>
+<h3 id="add-a-card">Add a card</h3>
+<ol>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>+ Add card</strong> at the foot of a column. A task card titled &quot;New task&quot; is added at the end
+of that column, selected, with its title editor open and &quot;New task&quot; selected.</li>
+<li>Type the title; your first key replaces &quot;New task&quot;. Press Enter, or <span class="on-touch">tap</span><span class="on-mouse">click</span> outside the card, to
+finish.</li>
+</ol>
+<p>If you type nothing, or empty the title, the card stays as &quot;New task&quot;. Adding the card and typing its
+title is one undo step.</p>
+<p>To edit a card's title later, <span class="on-touch">double tap</span><span class="on-mouse">double click</span> it; <span class="on-touch">double tap</span><span class="on-mouse">double click</span> the description to edit that. The
+other fields (assignees, priority, dates, tags, colour) are in the card's <strong>Properties</strong>: see
+<a href="task-cards.html">Task cards and assignments</a>.</p>
+<h3 id="move-cards">Move cards</h3>
+<p>A card moves the way any object does, in every input mode except Pen: press anywhere on the card
+and drag it.</p>
+<ul>
+<li><strong>Between columns, or up and down in one</strong>: drag the card over a column. The column is
+highlighted and a line shows where the card will land; let go and it drops in at the line.</li>
+<li><strong>Out of the kanban</strong>: drag the card off the kanban and let go on the board. It stays there as a
+free task card with all its fields, and the column closes the gap.</li>
+<li><strong>Into the kanban</strong>: drag a free task card onto a column. It joins the column at the line and
+takes the column's width. A card dragged from one kanban into another moves between them.</li>
+</ul>
+<p>Each of these moves is one undo step. Press Escape during the drag to put the card back.</p>
+<div class="on-mouse">
+<p>With the mouse over a column (its title, cards, gaps or <strong>+ Add card</strong>), the column is tinted so you
+can see which column you are in. The tint goes while you press or drag.</p>
+</div>
+<h3 id="sticky-to-card">A sticky becomes a card</h3>
+<p>Drag a <a href="sticky-notes.html">sticky note</a> onto a column. It becomes a task card at the line: the
+sticky's first line is the card's title, the rest of its text the description, and its colour the
+card's colour. A story-point or T-shirt-size token on the sticky becomes the card's estimate. One
+undo step turns it back into the sticky.</p>
+<p>A selection that holds anything other than task cards and stickies (a shape, a connector, another
+tool) does not join the kanban: it moves as it is, and any cards in it are left free where you let
+go.</p>
+<h3 id="whole-kanban">Move, copy or delete the whole kanban</h3>
+<p>Select the kanban by its title strip or its edge. Moving, <strong>Duplicate</strong>, copy and paste, and
+<strong>Delete</strong> take all its cards with it. <span class="on-touch">Double tap</span><span class="on-mouse">Double click</span> the kanban's title to rename it in place.</p>
+<h2 id="change-it">Change it</h2>
+<h3 id="columns">Columns</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a column's title to open its menu:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Rename</strong></td>
+<td>Opens a dialog to give the column a new title.</td>
+</tr>
+<tr>
+<td><strong>Colour</strong></td>
+<td>Picks the colour of the dot before the title: one of the 12 sticky colours, or <strong>None</strong>.</td>
+</tr>
+<tr>
+<td><strong>WIP Limit</strong></td>
+<td>Sets how many cards the column should hold (see <a href="#wip-limits">WIP limits</a>).</td>
+</tr>
+<tr>
+<td><strong>Move Left</strong>, <strong>Move Right</strong></td>
+<td>Moves the column one place, with its cards.</td>
+</tr>
+<tr>
+<td><strong>Delete Column</strong></td>
+<td>Deletes the column.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Delete Column</strong> deletes the column's cards too. When the column has cards, Lekh asks first, for
+example &quot;Delete column and its 3 cards?&quot;; choose <strong>Delete</strong> to go ahead. A card in it that is locked is
+not deleted: it stays on the board as a free card. <strong>Undo</strong> brings back the column and its cards. A
+kanban always keeps at least one column, so <strong>Delete Column</strong> is greyed out on the last one.</p>
+<p>To add a column, <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>+</strong> at the right end of the kanban's title strip. The new column is called
+&quot;Column 4&quot; (5, 6 and so on), goes after the last one and makes the kanban wider. A kanban has up to 12
+columns.</p>
+<h3 id="wip-limits">WIP limits</h3>
+<p>A WIP (work in progress) limit is the number of cards a column should hold at most.</p>
+<ol>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> the column's title and choose <strong>WIP Limit</strong>.</li>
+<li>Type a whole number from 1 to 999 and choose <strong>OK</strong>. Leave the box empty to remove the limit.</li>
+</ol>
+<p>The column's count then shows the cards against the limit, for example &quot;2 / 3&quot;. A WIP limit is a
+reminder, not a lock: you can still drop cards into a full column. While you drag a card over a
+column that it would take over its limit, the insertion line turns red; after the drop the count is
+red until the column is back within its limit. Any other value, such as 0 or &quot;abc&quot;, is refused with
+&quot;A WIP limit is a whole number from 1 to 999.&quot;</p>
+<h3 id="properties">Properties</h3>
+<p>Select the kanban and <span class="on-touch">tap</span><span class="on-mouse">click</span> the <strong>Properties</strong> gear in the selection menu to change:</p>
+<ul>
+<li><strong>Title</strong>: the kanban's name, shown in its title strip.</li>
+<li><strong>Default card colour</strong>: the colour of new cards added with <strong>+ Add card</strong>, or <strong>None</strong>.</li>
+</ul>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>OK</strong> to save. Changing the default colour does not recolour the cards you already have.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li><strong>Lock</strong> in the selection menu freezes the kanban: no column changes, no new cards, no cards
+dragged in, and a card dragged out or reordered snaps back with &quot;This kanban is locked.&quot; The cards
+themselves still open in <strong>Properties</strong>, and their fields can be edited unless a card is locked
+itself. See <a href="locking.html">Locking objects</a>.</li>
+<li>Viewers and commenters see the kanban and can select cards and open their <strong>Properties</strong> to read
+them; <strong>+ Add card</strong> is drawn dimmed and does nothing for them. See <a href="sharing.html">Sharing and roles</a>.</li>
+<li>Zoomed out below about 67 %, a kanban's controls (column titles, <strong>+ Add card</strong>, <strong>+</strong>) do not
+respond: the kanban can only be selected and moved. Zoom in to use them.</li>
+<li>A kanban holds up to 500 cards.</li>
+<li>Task cards can be connected with arrows; the kanban itself cannot. See
+<a href="connecting.html">Connecting shapes and arrows</a>.</li>
+<li>With the Pen tool, a drag on a card draws nothing and shows &quot;Drawing on this tool is not allowed&quot;.
+Switch to Select, or use Smart Pen, to move cards.</li>
+</ul>
+<h2 id="keys">Keys</h2>
+<p>With a card in a kanban selected (and no editor open), the arrow keys select the card next to it and
+<span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + an arrow moves it, one place up or down or one column across. Typing a letter starts
+editing the title. The kanban's own controls (column menus, <strong>+ Add card</strong>, <strong>+</strong>) need a pointer.</p>
+<div class="table-wrap"><table class="shortcuts" data-group="Kanban / Task card">
+<thead><tr><th>Keys</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><kbd>← ↑ → ↓</kbd></td><td>Select the neighbouring card</td></tr>
+<tr><td><kbd><span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + ← ↑ → ↓</kbd></td><td>Move the card one place or one column</td></tr>
+<tr><td><kbd>Enter</kbd></td><td>Edit the card's title</td></tr>
+<tr><td><kbd>Delete</kbd></td><td>Remove the card</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Clear the selection</td></tr>
+</tbody></table></div>
+
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="org-charts.html"><small>Previous</small>Org charts and user cards</a>
+      <a class="next" href="task-cards.html"><small>Next</small>Task cards and assignments</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

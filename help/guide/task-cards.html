@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Use task cards with assignees, priority, dates and tags, on their own or in a kanban.">
+<title>Task cards and assignments - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="task-cards">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html" aria-current="page">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Task cards and assignments</h1>
+    <p class="summary">Use task cards with assignees, priority, dates and tags, on their own or in a kanban.</p>
+<p><button type="button" class="video-btn" data-help-video="widget_taskcard" data-hosted="true" data-src="https://assets.lekh.app/help/videos/v1/widget_taskcard.mp4" data-captions="https://assets.lekh.app/help/videos/v1/widget_taskcard.json">Watch video: Using task cards <span class="len">(0:50)</span></button></p>
+
+<h2 id="add">Add it</h2>
+<ol>
+<li>Open <strong>Tools</strong> in the tool bar.</li>
+<li>In <strong>Planning</strong>, <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Task card</strong> to put a card in the middle of the view, or drag
+<strong>Task card</strong> to the place you want it.</li>
+</ol>
+<p>The new card is selected, with its title editor open on the text &quot;New task&quot;, all of it selected, so
+the first key you type replaces it. Type the title and press Enter, or <span class="on-touch">tap</span><span class="on-mouse">click</span> outside the card. If
+you type nothing, the card stays, titled &quot;New task&quot;. Adding the card and typing its title is one undo
+step. See <a href="tools-panel.html">The Tools panel</a> for searching and placing tools.</p>
+<p>In a kanban, <strong>+ Add card</strong> at the foot of a column adds a task card to that column the same way.
+See <a href="kanban.html">Kanban boards</a>.</p>
+<h2 id="card-face">What a card shows</h2>
+<p>From top to bottom, a card shows only the fields that are set, so a card with only a title is one
+line tall:</p>
+<ul>
+<li>a coloured stripe on the left, in the card's <strong>Colour</strong>;</li>
+<li>the <strong>priority</strong> as a coloured pill (Low, Medium, High or Urgent) and the <strong>title</strong> in bold, up to
+three lines;</li>
+<li>the <strong>description</strong> in grey, up to two lines;</li>
+<li>the <strong>dates</strong>: &quot;14 Dec – 18 Dec&quot;, &quot;Due 18 Dec&quot; or &quot;From 14 Dec&quot;. Once the due date has passed it
+turns red and the card says &quot;Overdue&quot;;</li>
+<li>the <strong>tags</strong> as grey chips, the <strong>assignees</strong> as initials, and the <strong>estimate</strong> as a small pill at
+the bottom right. Up to three tags and three assignees are shown, then &quot;+2&quot; and so on for the rest.</li>
+</ul>
+<p>A card whose title is empty (from an older or hand-edited board) shows a grey &quot;Untitled&quot;.</p>
+<h2 id="use">Use it</h2>
+<h3 id="move">Select and move a card</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a card to select it. Drag it from anywhere on it (its title, description, dates or chips) to
+move it. This works in every input mode, Smart Draw and Pen included, and never draws ink.</p>
+<h3 id="edit-in-place">Edit the title in place</h3>
+<ul>
+<li><span class="on-touch">Double tap</span><span class="on-mouse">Double click</span> the <strong>title</strong> to edit it on the card. Press Enter, or <span class="on-touch">tap</span><span class="on-mouse">click</span> outside, to finish.
+An emptied title keeps the title it had.</li>
+<li><span class="on-touch">Double tap</span><span class="on-mouse">Double click</span> the <strong>description</strong>, when the card shows one, to edit it on the card. It can have
+several lines; the card grows while you type.</li>
+<li>Every other field is changed in <a href="#properties">Properties</a>. A <span class="on-touch">double tap</span><span class="on-mouse">double click</span> anywhere else on the
+card only selects it.</li>
+</ul>
+<p>With a keyboard, select a card and press Enter to edit its title, or just start typing: the title
+editor opens and your letter is added at the end of the title.</p>
+<h3 id="connect">Connect cards</h3>
+<p>A task card can be connected like a shape: select it and drag one of the round handles in the middle
+of its sides to another card or shape. See <a href="connecting.html">Connecting shapes and arrows</a>.</p>
+<h2 id="properties">Properties</h2>
+<p>Select the card and <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Properties</strong> (the gear) in the selection menu, or <span class="on-touch">long press</span><span class="on-mouse">right click</span> the card
+and choose <strong>Properties</strong>. The <strong>Task card</strong> popup opens beside the card, or in the middle of the
+screen with a close button when there is no room beside it. Each change is saved at once and is one
+undo step; <span class="on-touch">tap</span><span class="on-mouse">click</span> outside the popup to close it.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What you can set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Title</strong></td>
+<td>Up to 200 characters. An emptied title keeps the old one.</td>
+</tr>
+<tr>
+<td><strong>Description</strong></td>
+<td>Plain text, up to 2000 characters, several lines. This is the only place to add a description to a card that has none; empty it to remove it.</td>
+</tr>
+<tr>
+<td><strong>Assignees</strong></td>
+<td>Up to 10 people; see <a href="#assignees">Assign people</a>.</td>
+</tr>
+<tr>
+<td><strong>Priority</strong></td>
+<td><strong>None</strong>, <strong>Low</strong>, <strong>Medium</strong>, <strong>High</strong> or <strong>Urgent</strong>.</td>
+</tr>
+<tr>
+<td><strong>Start</strong> and <strong>Due</strong></td>
+<td>Calendar dates; see <a href="#dates">Dates</a>.</td>
+</tr>
+<tr>
+<td><strong>Tags</strong></td>
+<td>Up to 5 short labels; see <a href="#tags">Tags</a>.</td>
+</tr>
+<tr>
+<td><strong>Colour</strong></td>
+<td>One of the 12 sticky colours, or <strong>None</strong>. It colours the card's stripe.</td>
+</tr>
+<tr>
+<td><strong>Estimate</strong></td>
+<td>A short text, up to 12 characters, such as &quot;5&quot; or &quot;XL&quot;. A story-point token can set it; see <a href="#estimate">Estimate with a token</a>.</td>
+</tr>
+</tbody>
+</table></div>
+<p>In a text field, Escape puts back what the field had before you typed, and the popup stays open.</p>
+<h3 id="assignees">Assign people</h3>
+<ol>
+<li>Under <strong>Assignees</strong>, <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>+ Add</strong>.</li>
+<li>Type the first letters of a name or an e-mail address. The list shows the people who can open the
+board, each with name and e-mail.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a person, or press Enter for the first one in the list.</li>
+</ol>
+<p>The last row always offers <strong>Add '(text)' as a name</strong>: it adds what you typed as a plain name, for
+someone who has no Lekh account. The card shows each assignee's initials; <span class="on-touch">tap</span><span class="on-mouse">click</span> the <strong>×</strong> on a chip
+in the popup to remove that person. Adding the same person twice changes nothing.</p>
+<p>Without an internet connection, on an on-device board, or when you edit through a public link
+without signing in, you can add typed names only.</p>
+<h3 id="dates">Dates</h3>
+<p><strong>Start</strong> and <strong>Due</strong> are calendar dates, without a time of day. A date picked from the calendar is
+saved at once; a date typed into the field is saved when you press Enter or leave the field. The
+<strong>×</strong> beside a date clears it.</p>
+<p>The start date cannot be after the due date: such a date is refused with &quot;The start date is after
+the due date.&quot; and the field shows the date it had.</p>
+<h3 id="tags">Tags</h3>
+<p>Type a tag in the <strong>+ tag</strong> field and press Enter, or leave the field. As you type, the field
+suggests the tags of the other task cards on this page, so the same work gets the same tag. A card
+has at most 5 tags of up to 24 characters each; a sixth is refused with &quot;A task card has at most 5
+tags.&quot; The same tag twice (in any upper or lower case) is added once. <span class="on-touch">Tap</span><span class="on-mouse">Click</span> the <strong>×</strong> on a tag to
+remove it.</p>
+<h3 id="status">Status and Remove from kanban</h3>
+<p>When the card is in a kanban, the popup also shows:</p>
+<ul>
+<li><strong>Status</strong>: the kanban's columns. Pick another column to move the card to the end of that column.</li>
+<li><strong>Remove from kanban</strong>: takes the card out; it stays as a free card beside the kanban.</li>
+</ul>
+<h2 id="estimate">Estimate with a token</h2>
+<p>Drag a story-point or T-shirt-size token onto a task card: the card is highlighted while the token
+is over it, and when you let go the card's <strong>Estimate</strong> becomes the token's label (&quot;5&quot;, &quot;XL&quot;). No
+token is left on the board. This works for a token dragged straight off a bank and for a token that
+is already on the board. See <a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a>.</p>
+<h2 id="kanban">Put a card in a kanban</h2>
+<ul>
+<li>Drag a free task card onto a kanban column: it joins the column where the line shows, and takes
+the column's width.</li>
+<li>Drag a card out of a kanban and drop it on the board: it stays a free task card, with all its
+fields.</li>
+<li>Drop a sticky note on a kanban column: it becomes a task card. Its first line becomes the title,
+the rest the description, and it keeps its colour.</li>
+</ul>
+<p>Each of these is one undo step. See <a href="kanban.html">Kanban boards</a> for columns, WIP limits and moving
+cards with the keyboard.</p>
+<h2 id="notices">Assignment notices</h2>
+<p>When you add a person (not a typed name) as an assignee, they get a notice in their inbox, for
+example &quot;Asha Rao assigned you a task: Fix login redirect&quot;. Opening it opens the board with the card
+selected and in view. The notice is also in their e-mail digest, unless they turned off
+<strong>Assignments</strong> in their notification settings.</p>
+<ul>
+<li>A typed name gets no notice (there is no account to tell), and removing someone sends nothing.</li>
+<li>A person gets at most one notice an hour for the same card, so removing and adding them again
+does not send a second one.</li>
+<li>If the person cannot open the board, the popup says &quot;(name) can't see this board, so they weren't
+notified.&quot; Share the board with them first; see <a href="sharing.html">Sharing and roles</a>.</li>
+</ul>
+<p>See <a href="mentions-inbox.html">@mentions, the inbox and e-mail</a> for the inbox and e-mail settings.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li><strong>Lock</strong> in the selection menu keeps a card in place and makes its fields read-only; its
+<strong>Properties</strong> still opens, read-only. See <a href="locking.html">Locking objects</a>.</li>
+<li>Viewers and commenters can open a card's <strong>Properties</strong> too, from the selection menu (<span class="on-touch">tap</span><span class="on-mouse">click</span> the
+card) or by <span class="on-touch">long press</span><span class="on-mouse">right click</span>: it opens read-only, every field drawn but dimmed, and nothing can be
+changed. See <a href="sharing.html">Sharing and roles</a>.</li>
+<li><strong>Duplicate</strong> a card in a kanban, and the copy is a free card.</li>
+<li>Task cards have no custom fields, tag colours, times of day, reminders or syncing with other
+tools, and a task card cannot be turned back into a sticky note.</li>
+</ul>
+<h2 id="keys">Keys</h2>
+<p>With a card in a kanban selected and no editor open:</p>
+<div class="table-wrap"><table class="shortcuts" data-group="Kanban / Task card">
+<thead><tr><th>Keys</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><kbd>← ↑ → ↓</kbd></td><td>Select the neighbouring card</td></tr>
+<tr><td><kbd><span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + ← ↑ → ↓</kbd></td><td>Move the card one place or one column</td></tr>
+<tr><td><kbd>Enter</kbd></td><td>Edit the card's title</td></tr>
+<tr><td><kbd>Delete</kbd></td><td>Remove the card</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Clear the selection</td></tr>
+</tbody></table></div>
+
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="kanban.html"><small>Previous</small>Kanban boards</a>
+      <a class="next" href="poll.html"><small>Next</small>Polls</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

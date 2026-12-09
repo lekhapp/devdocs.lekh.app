@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Run a countdown everyone on the board sees, with an optional chime at the end.">
+<title>Timer - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="timer">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html" aria-current="page">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Timer</h1>
+    <p class="summary">Run a countdown everyone on the board sees, with an optional chime at the end.</p>
+<p><button type="button" class="video-btn" data-help-video="widget_timer" data-hosted="true" data-src="https://assets.lekh.app/help/videos/v1/widget_timer.mp4" data-captions="https://assets.lekh.app/help/videos/v1/widget_timer.json">Watch video: Using the timer <span class="len">(0:40)</span></button></p>
+
+<h2 id="add-a-timer">Add it</h2>
+<p>Open <strong>Tools</strong> and <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Timer</strong> under <strong>Activities</strong>, or drag it onto the board. A timer is
+added at 05:00, ready to start. See <a href="tools-panel.html">The Tools panel</a>.</p>
+<p>A timer shows a label line at the top, the time in big digits beside a progress ring, and a row of
+buttons: <strong>Start</strong>, <strong>Reset</strong>, <strong>+1 min</strong>, the speaker and <strong>More</strong> (⋯).</p>
+<h2 id="use-it">Use it</h2>
+<h3 id="pick-a-length">Pick a length</h3>
+<ol>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> the digits. A list opens beside them: <strong>1 min</strong>, <strong>3 min</strong>, <strong>5 min</strong>, <strong>10 min</strong>,
+<strong>15 min</strong>, <strong>30 min</strong> and <strong>Custom…</strong>. The current length is ticked when it is one of these.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a length. The timer shows it and is ready to start.</li>
+</ol>
+<p>For any other length, choose <strong>Custom…</strong> and type it in the <strong>Timer length (mm:ss)</strong> dialog: <code>5</code>
+is five minutes, <code>90</code> is 90 minutes, <code>1:30</code> is a minute and a half. A timer runs from 1 second to
+99:59. A length it cannot use asks again, with &quot;A timer runs from 1 second to 99:59.&quot; and what you
+typed kept; <strong>Cancel</strong> changes nothing.</p>
+<p>You can pick a length only while the timer is stopped: before you start it, or once its time is
+up. While it runs or is paused, a <span class="on-touch">tap</span><span class="on-mouse">click</span> on the digits selects the timer instead. Press
+<strong>Reset</strong> first to change the length.</p>
+<h3 id="start-pause-resume">Start, Pause and Resume</h3>
+<ul>
+<li><strong>Start</strong> begins the countdown. The ring empties as the time runs down.</li>
+<li><strong>Pause</strong> stops it where it is; the digits turn grey.</li>
+<li><strong>Resume</strong> carries on from there.</li>
+</ul>
+<p>The first button is always the one you need next: <strong>Start</strong>, then <strong>Pause</strong>, then <strong>Resume</strong>.</p>
+<h3 id="add-a-minute-and-reset">+1 min and Reset</h3>
+<ul>
+<li><strong>+1 min</strong> adds a minute, while the timer runs, is paused or has not started. When the time is
+up, <strong>+1 min</strong> starts one more minute from now.</li>
+<li><strong>Reset</strong> stops the timer and puts back the length you picked last.</li>
+</ul>
+<h3 id="times-up">When time is up</h3>
+<p>At zero the timer turns red and reads &quot;Time's up&quot;. <strong>Reset</strong> becomes the main button and <strong>Start</strong>
+is greyed out until you reset the timer or pick a new length. Nothing else happens on its own; the
+timer stays at &quot;Time's up&quot; until someone resets it.</p>
+<h3 id="runs-for-everyone">Everyone sees the same timer</h3>
+<p>Start, Pause, Resume, +1 min and Reset reach everyone on the board at once, and everyone sees the
+same countdown. It keeps going when you reload the board or close it: when you come back, the timer
+shows the time left.</p>
+<p>These buttons are not undo steps, so Undo never stops, restarts or resets the countdown for
+everyone. A new length and a <strong>Settings</strong> change are undo steps. While the timer runs or is paused,
+Undo skips a length change with &quot;Can't change the length while the timer runs&quot;, and the next Undo
+goes on to the step before it.</p>
+<h2 id="change-it">Change it</h2>
+<h3 id="settings">Settings</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>More</strong> (⋯) at the end of the button row, then <strong>Settings…</strong>:</p>
+<ul>
+<li><strong>Label</strong>: a short name shown above the digits, up to 40 characters, such as &quot;Break&quot; or
+&quot;Brainstorm&quot;.</li>
+<li><strong>Chime at the end (everyone)</strong>: plays a short chime when the time is up. It is off for a new
+timer.</li>
+</ul>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>OK</strong> to save. The change is one undo step.</p>
+<h3 id="mute">The speaker</h3>
+<p>When the chime is on, the speaker button mutes it for you alone: <span class="on-touch">tap</span><span class="on-mouse">click</span> it to turn the chime off
+on your device, and again to turn it back on. Everyone else still hears it, and the app remembers
+your choice. While the chime is off for everyone, the speaker shows as off and does nothing.</p>
+<p>The chime plays once on each screen that has the timer in view when it reaches zero. A timer that
+was already at &quot;Time's up&quot; when you opened the board, or when you scrolled to it, does not chime.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li><strong>A locked timer still runs.</strong> Start, Pause, Resume, +1 min, Reset and a new length all work on
+a locked timer; only <strong>Settings</strong> is greyed out. See
+<a href="locking.html#locked-widgets">What a locked widget still does</a>.</li>
+<li><strong>Viewers and commenters</strong> see the countdown live, with <strong>Start</strong>, <strong>Reset</strong>, <strong>+1 min</strong> and
+<strong>More</strong> (⋯) greyed out. They cannot run the timer, but they can mute the chime with the speaker. See
+<a href="sharing.html#roles">Sharing and roles</a>.</li>
+<li><strong>Zoomed out</strong>: below 75 % zoom a <span class="on-touch">tap</span><span class="on-mouse">click</span> anywhere on the timer selects it, and the buttons do
+nothing. Zoom in to use them.</li>
+<li>The length list opens beside the digits, or in the middle of the screen with a close button when
+there is no room beside them (on a phone too). While it is open the board does not pan or zoom,
+with a gesture or a key; close it with Escape or its close button first.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> the label or the ring to select the timer, then drag it to move it. You can make a timer
+wider, not taller.</li>
+<li>Each device counts down by its own clock, so two devices whose clocks differ can show times a
+second apart.</li>
+<li>In an export the timer shows the time left at the moment of the export.</li>
+</ul>
+<h2 id="keys">Keys</h2>
+<p>With a keyboard, select the timer and press Enter. Tab then moves a ring through the timer's
+buttons, starting at <strong>Start</strong>, and Enter or Space presses the one with the ring. Tab past the last
+one leaves the timer. Typing a letter with the timer selected does nothing.</p>
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="voting.html"><small>Previous</small>Dot voting</a>
+      <a class="next" href="code-blocks.html"><small>Next</small>Code blocks</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

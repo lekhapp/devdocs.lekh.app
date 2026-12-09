@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Lock objects so nobody moves or changes them by accident, and unlock them again.">
+<title>Locking objects - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="locking">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html" aria-current="page">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Locking objects</h1>
+    <p class="summary">Lock objects so nobody moves or changes them by accident, and unlock them again.</p>
+
+<p>A locked object is read-only, content included: nobody can move, resize, restyle, edit or delete it
+until someone unlocks it. Lock a background, a template or a finished poll, and people keep working
+around it. Anyone who can edit the board can lock and unlock; a lock is not private to the person who
+made it.</p>
+<h2 id="lock">Lock an object</h2>
+<p>Select one or more objects, then do one of these:</p>
+<ul>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Lock</strong> (the padlock) in the selection menu.</li>
+<li><span class="on-touch">Long press</span><span class="on-mouse">Right click</span> the selection and choose <strong>Lock</strong>.</li>
+<li>Press <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Shift + L.</li>
+</ul>
+<p>Locking is one undo step, however many objects you lock at once. Locking a frame locks only the
+frame: what is inside it stays editable. To lock everything, select it all and lock.</p>
+<h2 id="select-a-locked-object">Select a locked object</h2>
+<p>A locked object looks exactly like an unlocked one until you select it. It is selected by its
+<strong>edge</strong> only:</p>
+<div class="on-mouse">
+<ul>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> just inside its edge. Hold <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> and <span class="on-touch">tap</span><span class="on-mouse">click</span> the edge to add it to a selection.</li>
+<li>A <span class="on-touch">tap</span><span class="on-mouse">click</span> inside it goes through to what is beneath, as if it were not there.</li>
+</ul>
+</div>
+<div class="on-touch">
+<ul>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> its edge. With a pen, <span class="on-touch">tap</span><span class="on-mouse">click</span> closer to the edge than with a finger.</li>
+<li>A <span class="on-touch">tap</span><span class="on-mouse">click</span> or a drag inside it goes through: in Select it selects what is beneath or starts a
+rubber band, in Smart Draw it draws, in Scroll it scrolls.</li>
+</ul>
+</div>
+<p>A rubber band and <strong>Select All</strong> never pick up a locked object. A locked object that others cover
+completely is reached by moving what covers it, or released with <a href="#unlock-all">Unlock All</a>.</p>
+<p>A selected locked object shows no handles. Its only mark is a small <strong>lock icon</strong> at the top-right
+corner of the selection, and its selection menu is just <strong>Unlock</strong>, <strong>Copy</strong>, <strong>Duplicate</strong> and
+<strong>Comment</strong>.</p>
+<div class="imgs"><figure class="small"><img src="img/locking/lock-icon.webp" alt="A selected sticky note with a blue lock icon at the top-right corner of its selection and no handles" loading="lazy"></figure></div>
+<h2 id="locked-by">Who locked it</h2>
+<p><span class="on-touch">Long press</span><span class="on-mouse">Right click</span> a locked object's edge, or the lock icon of a selected one. The menu starts with
+<strong>Locked by (name)</strong>, then <strong>Unlock</strong>, <strong>Copy</strong>, <strong>Duplicate</strong> and <strong>Comment</strong>.</p>
+<div class="on-mouse">
+<p>Hover the lock icon to see the same name: &quot;Locked by (name) · click to unlock&quot;.</p>
+</div>
+<div class="imgs"><figure class="small"><img src="img/locking/locked-by.webp" alt="The menu of a locked sticky note: Locked by Asha Writer, then Unlock, Copy, Duplicate and Comment" loading="lazy"></figure></div>
+<p>The menu reads just <strong>Locked</strong> when the name is not known: on an on-device board, for an account
+that has been deleted, or while the name is still loading. A lock made by an AI assistant shows the
+name of the person it works for.</p>
+<h2 id="unlock">Unlock</h2>
+<ul>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> the <strong>lock icon</strong> of a selected locked object. It unlocks at once, and the handles and the
+full selection menu come back.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Unlock</strong> in the selection menu, or choose <strong>Unlock</strong> in the menu of the previous
+section.</li>
+<li>Press <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Shift + L. On a selection that holds a locked object it unlocks all of it;
+otherwise it locks the selection.</li>
+</ul>
+<h3 id="unlock-all">Unlock All</h3>
+<p><span class="on-touch">Long press</span><span class="on-mouse">Right click</span> empty canvas and choose <strong>Unlock All</strong> to unlock every locked object on the page in one
+step. It is there only while the page has a locked object.</p>
+<h2 id="what-a-lock-stops">What a lock stops</h2>
+<p>On a locked object nothing of these works: move, nudge with the arrow keys, resize, rotate, edit its
+points, text editing, style and Properties changes, group and ungroup, Move To Front and Move To
+Back, Cut and Delete. The eraser and a Smart Draw scribble pass over it, and <strong>Clear Canvas</strong> deletes
+everything else and keeps it, with the message &quot;Locked objects were kept&quot;.</p>
+<ul>
+<li><strong>Copies are unlocked.</strong> <strong>Copy</strong> and paste, <strong>Duplicate</strong> and an <span class="on-apple">Option</span><span class="on-other">Alt</span>-drag copy give an unlocked
+copy. A copy of the whole board keeps its locks.</li>
+<li><strong>Connectors.</strong> A connector already attached to a locked object stays attached. A new connector
+dropped on it keeps a free end.</li>
+<li><strong>Containers.</strong> Dragging an unlocked frame or group leaves a locked object inside it where it is.</li>
+<li><strong>Text tool.</strong> With the Text tool, a <span class="on-touch">tap</span><span class="on-mouse">click</span> on a locked object adds a new text box on top of it.</li>
+</ul>
+<h2 id="locked-widgets">What a locked widget still does</h2>
+<p>A lock stops changes to a widget's content and settings, but people can still take part:</p>
+<ul>
+<li><a href="poll.html">Polls</a>: answer, change or take back your answer, show the results and reset the answers.
+<strong>Settings</strong> and <strong>+ Add option</strong> are disabled.</li>
+<li><a href="timer.html">Timer</a>: Start, Pause, Resume, +1 min and Reset all work, for everyone.</li>
+<li><a href="voting.html">Dot voting</a>: start and end a session and cast or remove votes.</li>
+<li><a href="banks.html">Sticky banks</a>: drag an item off the bank to get a new sticky or token.</li>
+<li><a href="kanban.html">Kanban boards</a>: a card dragged out snaps back with &quot;This kanban is locked.&quot;, and a free
+card dropped on it does not join. A <a href="mind-maps.html">mind map</a> or <a href="org-charts.html">org chart</a> says
+&quot;This map is locked.&quot; or &quot;This chart is locked.&quot; the same way.</li>
+</ul>
+<h2 id="undo">Undo and locks</h2>
+<ul>
+<li>Lock and unlock are each one undo step. Undo after your own lock unlocks again; undo after your
+own unlock locks it again, with the name of whoever had locked it.</li>
+<li>Your other undo steps cannot change a locked object. When someone else, or an AI assistant, locked
+it after your change, Undo shows &quot;This object is locked. Undo skipped this change.&quot; and skips that
+step; the next Undo reaches the step before it.</li>
+<li>Because your own lock is the newest step, Undo reaches it first: lock after a move, and the first
+Undo unlocks, the second undoes the move.</li>
+<li>Taking back a poll answer or a vote with Undo still works on a locked widget.</li>
+</ul>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li><strong>Roles</strong> (<a href="sharing.html">Sharing and roles</a>). Only people who can edit lock and unlock.
+<ul>
+<li>A <strong>commenter</strong> selects a locked object by its edge, sees the lock icon and &quot;Locked by (name)&quot;,
+and can <strong>Comment</strong>. A <span class="on-touch">tap</span><span class="on-mouse">click</span> on the icon does nothing, and there is no <strong>Lock</strong>, <strong>Unlock</strong> or
+<strong>Unlock All</strong>.</li>
+<li>A <strong>viewer</strong> sees nothing of locks. A viewer cannot select a shape, locked or not, and gets no
+lock icon, no &quot;Locked by&quot; and no menu on it. The exceptions are a task card and a mind map or org
+chart item: a viewer can still open its read-only <strong>Properties</strong>, with no lock information.</li>
+</ul>
+</li>
+<li><strong>Comments.</strong> Anyone who can comment can comment on a locked object (<a href="comments.html">Comments</a>).</li>
+<li><strong>Exports.</strong> The lock icon is never in an export or a thumbnail.</li>
+<li><strong>Older apps.</strong> Lekh versions before whiteboarding ignore locks: their users can move and edit a
+locked object (<a href="compatibility.html">Older app versions</a>).</li>
+<li><strong>AI assistants</strong> can lock and unlock too; any other change to a locked object fails until it is
+unlocked (<a href="ai-mcp.html">Lekh with AI assistants</a>).</li>
+</ul>
+<h2 id="keys">Keys</h2>
+<div class="table-wrap"><table class="shortcuts" data-group="Lock">
+<thead><tr><th>Keys</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><kbd><span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Shift + L</kbd></td><td>Lock / Unlock</td></tr>
+</tbody></table></div>
+
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="markdown-blocks.html"><small>Previous</small>Markdown blocks</a>
+      <a class="next" href="sharing.html"><small>Next</small>Sharing and roles</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

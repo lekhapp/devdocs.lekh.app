@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Run a dot vote on the board and see the top results.">
+<title>Dot voting - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="voting">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html" aria-current="page">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Dot voting</h1>
+    <p class="summary">Run a dot vote on the board and see the top results.</p>
+<p><button type="button" class="video-btn" data-help-video="widget_vote" data-hosted="true" data-src="https://assets.lekh.app/help/videos/v1/widget_vote.mp4" data-captions="https://assets.lekh.app/help/videos/v1/widget_vote.json">Watch video: Using dot voting <span class="len">(0:42)</span></button></p>
+
+<p>Dot voting lets everyone who can edit the board vote on the sticky notes (or other objects) already
+on it. A <strong>Voting</strong> object runs the session: you set it up, press <strong>Start</strong>, everyone votes on the
+board itself, and <strong>End voting</strong> shows the totals and the top three. To ask a question with fixed
+answers instead, use a <a href="poll.html">poll</a>.</p>
+<h2 id="add-it">Add it</h2>
+<ol>
+<li>Open <strong>Tools</strong> in the tool bar.</li>
+<li>In <strong>Activities</strong>, <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Voting</strong> to put it in the middle of the view, or drag it to the
+place you want.</li>
+</ol>
+<p>The new vote is called <strong>Dot vote</strong> and reads &quot;Not started · 3 votes each · Stickies&quot;. See
+<a href="tools-panel.html">The Tools panel</a> for searching and placing tools.</p>
+<h2 id="set-it-up">Set it up</h2>
+<h3 id="settings">Settings</h3>
+<p>Set the vote up before you start it:</p>
+<ol>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> the <strong>⋯</strong> at the right of the vote's buttons and choose <strong>Settings…</strong>.</li>
+<li>Change what you need:</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Title</strong></td>
+<td>the vote's name, up to 60 characters</td>
+</tr>
+<tr>
+<td><strong>Votes per person</strong></td>
+<td>how many votes each person has, 1 to 99 (3 to start with)</td>
+</tr>
+<tr>
+<td><strong>Votes per object</strong></td>
+<td>how many of their votes one person may put on one object (1 to start with)</td>
+</tr>
+<tr>
+<td><strong>Vote on</strong></td>
+<td><strong>Stickies</strong>, or <strong>All objects</strong>: every shape, sticky, card, image and text, but not frames or grids</td>
+</tr>
+<tr>
+<td><strong>Where</strong></td>
+<td><strong>This page</strong>, or <strong>One frame</strong>: only the objects inside the frame you pick in <strong>Frame</strong></td>
+</tr>
+<tr>
+<td><strong>Anonymous</strong></td>
+<td>on: names are not shown. Off: the results list who voted for what</td>
+</tr>
+<tr>
+<td><strong>Hide results until the end</strong></td>
+<td>on: everyone sees only their own votes until the vote ends. Off: the totals show live</td>
+</tr>
+</tbody>
+</table></div>
+<ol start="3">
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>OK</strong> to save.</li>
+</ol>
+<p>Settings can be changed only before the vote starts: once it is running or has ended,
+<strong>Settings…</strong> is dimmed. To change them later, <strong>Reset</strong> the vote first (see
+<a href="#run-it-again">Run it again</a>).</p>
+<h2 id="use-it">Use it</h2>
+<h3 id="start">Start</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Start</strong>. Voting opens for everyone on the page, and the vote shows how many votes you have
+left, for example &quot;3 of 3 votes left&quot;.</p>
+<p>Only one vote can run on a page at a time. Starting a second one shows &quot;Another vote is already
+running on this page.&quot; with <strong>End the other session</strong>, which ends the first vote so you can start
+this one.</p>
+<h3 id="vote">Vote</h3>
+<p>While voting is open, every object you can vote on gets a round <strong>vote chip</strong> at its top-right
+corner, locked objects too.</p>
+<ul>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a chip to put a vote on that object. The chip shows your votes as dots (a number above
+three), and a <strong>+</strong> where you have not voted. The vote counts down: &quot;2 of 3 votes left&quot;.</li>
+<li>With one vote per object, <span class="on-touch">tap</span><span class="on-mouse">click</span> the chip again to take your vote back. When you may put several
+votes on one object, each <span class="on-touch">tap</span><span class="on-mouse">click</span> adds one up to the limit, and the next <span class="on-touch">tap</span><span class="on-mouse">click</span> takes all your
+votes there back.</li>
+<li>When your votes are used up, a <span class="on-touch">tap</span><span class="on-mouse">click</span> on another chip shows &quot;No votes left.&quot; Take a vote back to
+move it.</li>
+</ul>
+<div class="on-mouse">
+<p>To take back a single vote, <span class="on-apple">Option</span><span class="on-other">Alt</span>-click the chip.</p>
+</div>
+<div class="on-touch">
+<p>To take back a single vote, long press the chip.</p>
+</div>
+<p>The chips work in every input mode, also on a selected object, and each vote is one undo step.
+While the results are hidden you see only your own votes. With <strong>Hide results until the end</strong> off,
+a chip shows the object's total so far, with a blue ring around the chips you voted on.</p>
+<h3 id="results">End voting and the results</h3>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>End voting</strong> when everyone is done. Then:</p>
+<ul>
+<li>each object that got votes shows its total on its chip,</li>
+<li>the three objects with the most votes get an orange ring,</li>
+<li>the vote lists the results by rank (up to 10 rows), each with the start of the object's text
+(&quot;(no text)&quot; for an image or an empty sticky) and its number of votes. When the vote is not
+anonymous, the voters' names are under each row.</li>
+</ul>
+<p>Objects with the same number of votes are ranked in the order they are stacked on the board, the
+one at the back first.</p>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Select top 3</strong> to select the three winners on the board, for example to move them or
+<a href="frames.html">place them in a frame</a>.</p>
+<h3 id="run-it-again">Run it again</h3>
+<ul>
+<li><strong>Reopen</strong> opens the ended vote again with everyone's votes kept, so people can change their
+votes. End it again for new results.</li>
+<li><strong>Reset</strong> (in the <strong>⋯</strong> menu) clears every vote and puts the vote back to setup, after asking
+&quot;Reset voting?&quot;. Use it to change the settings or to run a new round.</li>
+</ul>
+<p>A copy of a vote (Duplicate, or copy and paste) starts in setup with no votes.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li><strong>What gets a chip.</strong> Only objects on the vote's page (or inside its frame), that match <strong>Vote
+on</strong>. Connectors, drawings, frames, grids and tools such as task cards never get one. Deleting an
+object you voted for gives your vote back.</li>
+<li><strong>Small objects.</strong> An object smaller than about 40 pixels on screen shows no chip: zoom in to vote
+on it. Below 75 % zoom, a <span class="on-touch">tap</span><span class="on-mouse">click</span> on the vote's buttons selects the vote instead: zoom in to
+press <strong>Start</strong> or <strong>End voting</strong>.</li>
+<li><strong>Locked vote.</strong> Everyone who can edit the board can still start, vote, end, reopen and reset a
+locked vote, and undo their own votes on it. <strong>Settings…</strong> stays dimmed until it is unlocked, and
+it cannot be moved or deleted. See <a href="locking.html">Locking objects</a>.</li>
+<li><strong>Viewers and commenters</strong> cannot vote. While voting is open they see &quot;Voting in progress&quot; and
+dimmed buttons, and no chips; after the end they see the totals and the results like everyone
+else. See <a href="sharing.html">Sharing and roles</a>.</li>
+<li><strong>Export.</strong> The chips and the orange rings are shown on screen only; the vote's results list is
+part of an export or a print.</li>
+<li><strong>AI assistants</strong> connected to the board can start, end and reset a vote and read its results, but
+they cannot vote. See <a href="ai-mcp.html">Lekh with AI assistants</a>.</li>
+<li><strong>Keyboard.</strong> Tab reaches the vote's buttons and the <strong>⋯</strong>; voting itself needs a <span class="on-touch">tap</span><span class="on-mouse">click</span> on the
+chips.</li>
+</ul>
+<p>To see a vote in action, select it and <span class="on-touch">tap</span><span class="on-mouse">click</span> (i) in the selection menu, or use <strong>Watch video</strong>
+above.</p>
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="poll.html"><small>Previous</small>Polls</a>
+      <a class="next" href="timer.html"><small>Next</small>Timer</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

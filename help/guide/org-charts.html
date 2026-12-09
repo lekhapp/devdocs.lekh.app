@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Build an org chart of people cards with reports, peers and departments.">
+<title>Org charts and user cards - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="org-charts">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html" aria-current="page">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Org charts and user cards</h1>
+    <p class="summary">Build an org chart of people cards with reports, peers and departments.</p>
+<p><button type="button" class="video-btn" data-help-video="widget_orgchart" data-hosted="true" data-src="https://assets.lekh.app/help/videos/v1/widget_orgchart.mp4" data-captions="https://assets.lekh.app/help/videos/v1/widget_orgchart.json">Watch video: Using org charts <span class="len">(0:59)</span></button></p>
+
+<p>An org chart is a tree of <strong>user cards</strong>: one person at the top, their reports below them, and
+everyone's reports below them. The chart keeps itself tidy: add, move or remove a card and the
+others make room.</p>
+<h2 id="add-an-org-chart">Add it</h2>
+<p>Open <strong>Tools</strong> and <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Org chart</strong> under <strong>Structure</strong> (or drag it to the spot you want). One
+user card appears, selected, with its name field ready: type the person's name. See
+<a href="tools-panel.html">The Tools panel</a>.</p>
+<p>User cards are not in the Shape Library: every card starts in an org chart.</p>
+<h2 id="user-card">The user card</h2>
+<p>A card has a colour band on its left and four fields:</p>
+<ul>
+<li><strong>Name</strong>, in bold;</li>
+<li><strong>Role</strong>;</li>
+<li><strong>Department</strong>;</li>
+<li><strong>Attributes</strong>: free lines such as &quot;Location: Pune&quot;.</li>
+</ul>
+<p>A <strong>Hiring</strong> label shows in the top-right corner of a card whose Hiring switch is on. A card has no
+photo.</p>
+<h2 id="use-it">Use it</h2>
+<h3 id="reports-and-peers">Add reports and peers</h3>
+<p>Select a card. Small <strong>+</strong> handles show around it:</p>
+<ul>
+<li><strong>+</strong> below the card adds a <strong>report</strong>: a new card under it.</li>
+<li><strong>+</strong> on the left or right adds a <strong>peer</strong>: a new card beside it, with the same manager, before
+or after it in the row.</li>
+</ul>
+<p>There is no <strong>+</strong> above a card: its manager is already there. The top card has no peers, so it shows
+only the <strong>+</strong> below.</p>
+<p>The new card is selected with its name field ready: type the name. A new card under a compact card
+is compact too, with its manager's colour.</p>
+<div class="on-mouse">
+<p>With the keyboard, select a card (not while typing on it) and press Tab for a report, or Enter for a
+peer after it. Press Escape when you finish typing, then Tab or Enter again for the next card. See
+<a href="#keys">Keys</a>.</p>
+</div>
+<p>Each new card is one undo step.</p>
+<h3 id="edit-a-field">Edit a field</h3>
+<p><span class="on-touch">Double tap</span><span class="on-mouse">Double click</span> a field on the card to edit it: only that field changes. A field that still shows its
+placeholder (Name, Role, Department) opens with the placeholder selected, so what you type replaces
+it. Press Escape, or <span class="on-touch">tap</span><span class="on-mouse">click</span> outside the card, to finish. The text shrinks to fit the card.</p>
+<div class="on-mouse">
+<p>With a card selected, just start typing: the text goes into its name.</p>
+</div>
+<p>To edit every field in one place, use <a href="#properties">Properties</a>.</p>
+<h3 id="change-manager">Change someone's manager</h3>
+<p>Drag a selected card onto another card: it becomes that person's report, and its own reports move
+with it. While you drag, the card under the pointer is highlighted. Drop it between two peers to put
+it in that place in the row.</p>
+<p>Dropped anywhere else, the card goes back to its place. To keep a card where you drop it, turn
+<strong>Auto layout</strong> off in the <a href="#chart">Chart section</a> first.</p>
+<div class="on-mouse">
+<p>Or hold <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> as you let go: the card stays where you dropped it, and <strong>Auto layout</strong> turns off for
+the chart.</p>
+</div>
+<p>Each move is one undo step.</p>
+<h3 id="fold">Hide and show reports</h3>
+<p>A manager has a small round chip under the card. <span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>−</strong> to hide all their reports; the chip
+then shows <strong>+</strong> and the number hidden (&quot;+3&quot;). <span class="on-touch">Tap</span><span class="on-mouse">Click</span> it to show them again. The <strong>−</strong> shows while
+a card of the chart is selected; a &quot;+N&quot; chip always shows.</p>
+<p>Hidden cards are also left out of exports.</p>
+<h3 id="duplicate">Copy a person or a team</h3>
+<p>Select a card other than the top one and <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Duplicate</strong> (or press <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + D): the card and all
+its reports are copied, and the copy joins the same manager, right after the original. One undo
+removes the copy.</p>
+<div class="on-mouse">
+<p><span class="on-apple">Option</span><span class="on-other">Alt</span>-drag a card to copy it and its reports. Let go on an empty spot and the copy joins the same
+manager, right after the original; let go on another card and the copy reports to that card. Either
+way it is one undo step.</p>
+</div>
+<p>The top card cannot be copied, cut or duplicated on its own. To copy the whole chart, select it all
+(<strong>Select whole chart</strong> in <a href="#chart">the Chart section</a>) and duplicate it.</p>
+<h3 id="delete">Delete</h3>
+<p>Select a card and press Delete, or <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Delete</strong> in its selection menu: the card <strong>and all its
+reports</strong> are deleted. Deleting the top card deletes the whole chart. Either way it is one undo step.</p>
+<h2 id="change-it">Change it</h2>
+<h3 id="properties">Properties</h3>
+<p>Select a card and <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Properties</strong> in its selection menu, or <span class="on-touch">long press</span><span class="on-mouse">right click</span> the card and choose
+<strong>Properties</strong>. The popup opens beside the card; when there is no room, as on a phone, it opens in
+the middle with an <strong>X</strong> to close it.</p>
+<ul>
+<li><strong>Name</strong>, <strong>Role</strong>, <strong>Department</strong>, <strong>Attributes</strong>: type, then press Enter or move to another
+field. <strong>Attributes</strong> can hold several lines: Enter starts a new line, <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Enter finishes.
+Escape puts the field back as it was.</li>
+<li><strong>Hiring</strong>: shows or hides the Hiring label on the card.</li>
+<li><strong>Card colour</strong>: <span class="on-touch">tap</span><span class="on-mouse">click</span> the swatch and pick one of the 12 colours for the band.</li>
+<li><strong>Card size</strong>: <strong>Full</strong> shows all four fields; <strong>Compact</strong> makes a smaller card with only the name
+and role. The department and attributes are kept, and come back when you switch to <strong>Full</strong>.</li>
+</ul>
+<div class="on-mouse">
+<p>Tab and Shift + Tab move between the four text fields.</p>
+</div>
+<p>Each change is one undo step, and everyone on the board sees it at once.</p>
+<h3 id="chart">The Chart section</h3>
+<p>When the card is in an org chart, the same popup has a <strong>Chart</strong> section below the card's own
+fields. It changes the whole chart:</p>
+<ul>
+<li><strong>Direction</strong>: which way the chart grows: <strong>Right</strong>, <strong>Left</strong>, <strong>Both</strong>, <strong>Down</strong> (the default)
+or <strong>Up</strong>.</li>
+<li><strong>Line style</strong>: <strong>Elbow</strong> (the default), <strong>Curved</strong> or <strong>Straight</strong>.</li>
+<li><strong>Auto layout</strong>: on, the chart arranges its cards itself; off, cards stay where you put them.</li>
+<li><strong>Tidy up</strong>: arranges the cards once, neatly.</li>
+<li><strong>Select whole chart</strong>: selects every card of the chart and closes the popup, ready to move, copy
+or delete the chart.</li>
+<li><strong>Detach from chart</strong>: takes this card (with its reports) out of the chart as a free card. The
+top card cannot be detached.</li>
+</ul>
+<h3 id="free-card">A free user card</h3>
+<p>A detached card is a free user card. Its <strong>Properties</strong> have the card fields and no <strong>Chart</strong>
+section. Drag it onto a card of an org chart and it joins the chart as that person's report.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>A selected card's selection menu has <strong>Info</strong>, <strong>Delete</strong>, <strong>Duplicate</strong> (not on the top card),
+<strong>Properties</strong>, <strong>Lock</strong>, <strong>Comment</strong> and <strong>More</strong> (⋯). It has no Fill, Line Style or Text items:
+a card's colour is in <strong>Properties</strong>.</li>
+<li><strong>Lock</strong> a card to keep it as it is: the chart does not move it, and it cannot be moved, edited or
+deleted, but you can still add reports under it. Lock the whole chart (<strong>Select whole chart</strong>,
+then <strong>Lock</strong>) and nothing can be added, moved or removed; <strong>Select whole chart</strong> still works. See
+<a href="locking.html">Locking objects</a>.</li>
+<li>Viewers and commenters see the chart and its &quot;+N&quot; chips but cannot change it. They can open a
+card's <strong>Properties</strong> to read it (<span class="on-touch">long press</span><span class="on-mouse">right click</span> the card, then <strong>Properties</strong>). See
+<a href="sharing.html#roles">Sharing and roles</a>.</li>
+<li>A card in a chart cannot be grouped with other objects.</li>
+<li>Mind maps work the same way, with topics in place of cards: see <a href="mind-maps.html">Mind maps</a>.</li>
+</ul>
+<h2 id="keys">Keys</h2>
+<p>With a card of a chart selected and no field being edited:</p>
+<div class="table-wrap"><table class="shortcuts" data-group="Org chart">
+<thead><tr><th>Keys</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><kbd>Tab</kbd></td><td>Add a report</td></tr>
+<tr><td><kbd>Enter</kbd></td><td>Add a peer after</td></tr>
+<tr><td><kbd>Shift + Enter</kbd></td><td>Add a peer before</td></tr>
+<tr><td><kbd>Shift + Tab</kbd></td><td>Promote the card</td></tr>
+<tr><td><kbd><span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Enter</kbd></td><td>Edit the card's name</td></tr>
+<tr><td><kbd>← ↑ → ↓</kbd></td><td>Select the manager, first report, previous or next peer</td></tr>
+<tr><td><kbd>Delete / Backspace</kbd></td><td>Delete the card and its reports</td></tr>
+<tr><td><kbd>Space</kbd></td><td>Collapse / expand the reports</td></tr>
+</tbody></table></div>
+
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="mind-maps.html"><small>Previous</small>Mind maps</a>
+      <a class="next" href="kanban.html"><small>Next</small>Kanban boards</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

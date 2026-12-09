@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="The six input modes of the tool bar, what a tap or drag does in each, and how widgets such as task cards and timers behave in every mode.">
+<title>Select, Scroll, Pen, Smart Pen, Erase, Text - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="input-modes">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html" aria-current="page">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Select, Scroll, Pen, Smart Pen, Erase, Text</h1>
+    <p class="summary">The six input modes of the tool bar, what a tap or drag does in each, and how widgets such as task cards and timers behave in every mode.</p>
+
+<p>The first six buttons of the tool bar choose what a tap or a drag on the board does. Only one
+mode is on at a time; its button stays highlighted.</p>
+<h2 id="modes">The six modes</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Button</th>
+<th>Key</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Select</strong></td>
+<td>V</td>
+<td>selects shapes (a selection rectangle), or moves the shape it starts on</td>
+</tr>
+<tr>
+<td><strong>Scroll</strong></td>
+<td>H</td>
+<td>scrolls the board</td>
+</tr>
+<tr>
+<td><strong>Pen</strong></td>
+<td>P</td>
+<td>draws freehand ink</td>
+</tr>
+<tr>
+<td><strong>Smart Pen</strong></td>
+<td>S</td>
+<td>draws, and turns rough shapes into neat ones</td>
+</tr>
+<tr>
+<td><strong>Erase</strong></td>
+<td>E</td>
+<td>erases what it passes over</td>
+</tr>
+<tr>
+<td><strong>Text</strong></td>
+<td>T</td>
+<td>adds text where you <span class="on-touch">tap</span><span class="on-mouse">click</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>The names in this page are the ones the buttons' tooltips and <strong>Shortcut Keys</strong> use. When the tool
+bar is short of room and a mode moves into its overflow list, the list calls Pen <strong>Draw</strong>, Smart Pen
+<strong>Smart Draw</strong> and Text <strong>Add Text</strong>.</p>
+<div class="hb host-mac host-web">
+<p>A board opens in <strong>Select</strong>.</p>
+</div>
+<div class="hb host-ios host-android">
+<p>A board opens in <strong>Smart Pen</strong>.</p>
+</div>
+<p>The keys need a keyboard. While text is being edited, or one object with text is selected, a
+letter is typed instead (see <a href="shortcuts.html">Keyboard shortcuts</a>).</p>
+<h2 id="select">Select</h2>
+<ul>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a shape to select it.</li>
+<li>Drag on empty board to draw a selection rectangle; everything inside it is selected.</li>
+<li>Drag a shape to move it. <span class="on-apple">Option</span><span class="on-other">Alt</span> + drag a shape to move a copy of it.</li>
+<li><span class="on-touch">Double tap</span><span class="on-mouse">Double click</span> the board to add text there; <span class="on-touch">double tap</span><span class="on-mouse">double click</span> a shape to edit its text.</li>
+</ul>
+<div class="on-touch">
+<p>Drag with two fingers to scroll the board, and pinch to zoom.</p>
+</div>
+<div class="on-mouse">
+<p><span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + click adds a shape to the selection or removes it. <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + drag scrolls the board, and
+<span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + the scroll wheel zooms.</p>
+</div>
+<h2 id="scroll">Scroll</h2>
+<p>A drag anywhere scrolls the board, also over shapes, so you can move around without changing
+anything. <span class="on-touch">Tap</span><span class="on-mouse">Click</span> a shape to select it.</p>
+<h2 id="pen">Pen</h2>
+<ul>
+<li>Draw freehand. Nothing is recognised: what you draw stays as you drew it.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> the board to draw a dot. A <span class="on-touch">tap</span><span class="on-mouse">click</span> on a widget draws nothing and selects nothing.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Pen</strong> again when it is already on to choose the ink colour and line width.</li>
+</ul>
+<div class="on-touch">
+<p>Drag with two fingers to scroll the board.</p>
+</div>
+<div class="on-mouse">
+<p><span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + drag scrolls the board.</p>
+</div>
+<h2 id="smart-pen">Smart Pen</h2>
+<ul>
+<li>Draw a rectangle, an ellipse, a triangle or a line and it becomes a neat shape (see
+<a href="smart-draw.html">Smart Draw and shape recognition</a>).</li>
+<li>Draw a line from one shape to another to connect them, and add an arrow head at its end (see
+<a href="connecting.html">Connecting shapes and arrows</a>).</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a shape to select it; <span class="on-touch">double tap</span><span class="on-mouse">double click</span> anywhere to add or edit text.</li>
+<li><span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>Smart Pen</strong> again when it is already on to choose the colour and line width.</li>
+</ul>
+<div class="on-touch">
+<p>Drag with two fingers to scroll the board.</p>
+</div>
+<div class="on-mouse">
+<p><span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + drag scrolls the board.</p>
+</div>
+<h2 id="erase">Erase</h2>
+<ul>
+<li>Drag over ink and shapes to erase them, sticky notes, frames and mind-map nodes included.</li>
+<li>The eraser never erases a widget (a task card, a kanban, a timer, ...) or a locked object. To
+remove a widget, select it and use <strong>Delete</strong>.</li>
+<li>A <span class="on-touch">tap</span><span class="on-mouse">click</span> on the board only reminds you that <strong>Erase mode is on</strong>.</li>
+</ul>
+<div class="on-touch">
+<p>Drag with two fingers to scroll the board.</p>
+</div>
+<h2 id="text">Text</h2>
+<p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> anywhere on the board to add text there, then type. When you finish the text, the tool bar
+goes back to <strong>Select</strong>. See <a href="text.html">Adding text</a>.</p>
+<h2 id="widgets">Widgets in every mode</h2>
+<p>Widgets are the objects from <strong>Tools</strong> that have their own controls: task cards, kanban boards,
+polls, dot voting, timers, sticky banks, code blocks and markdown blocks. Their controls work in
+every mode: with Pen, Smart Pen, Erase or Text on you can still start and pause a timer, vote or
+tick a checkbox, without changing mode.</p>
+<p>Where the inside of a widget has no control of its own, a <span class="on-touch">tap</span><span class="on-mouse">click</span> goes through to the board:
+it selects what is under it, or nothing.</p>
+<h3 id="select-a-widget">Selecting and moving a widget</h3>
+<p>A widget is selected and moved by its <strong>edge</strong>, the thin band along its outline (wider for a
+finger than for a mouse):</p>
+<ul>
+<li>In <strong>Select</strong>, <span class="on-touch">tap</span><span class="on-mouse">click</span> the edge to select the widget, or drag the edge to move it. A task card
+is all edge: <span class="on-touch">tap</span><span class="on-mouse">click</span> or drag anywhere on it.</li>
+<li>In <strong>Smart Pen</strong>, <span class="on-touch">tap</span><span class="on-mouse">click</span> the edge to select it. To move it, change to <strong>Select</strong>.</li>
+<li>In <strong>Pen</strong>, a <span class="on-touch">tap</span><span class="on-mouse">click</span> or a drag on a widget does not select it.</li>
+<li>A locked widget is selected by its edge too, but does not move (see
+<a href="locking.html">Locking objects</a>).</li>
+</ul>
+<h3 id="no-ink-on-widgets">Pen and Smart Pen do not draw on widgets</h3>
+<p>A stroke that starts on a widget with <strong>Pen</strong> or <strong>Smart Pen</strong> does nothing to the board: no ink,
+no shape, no selection, no move. The board shows <strong>Drawing on this tool is not allowed</strong> where you
+pressed.</p>
+<div class="imgs"><figure><img src="img/input-modes/input-mode-toast.webp" alt="A task card with the message Drawing on this tool is not allowed beside it, after a Pen stroke on the card" loading="lazy"></figure></div>
+<ul>
+<li>A stroke that starts <strong>outside</strong> a widget is ordinary ink, even where it crosses the widget.</li>
+<li>Sticky notes, frames, grids and mind-map and org-chart nodes are not widgets: the Pen and the
+Smart Pen draw on them as on any shape.</li>
+<li>A widget's own drag still works: you can pull a sticky off a sticky bank with Pen or Smart Pen
+on.</li>
+<li>With a mouse, <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + drag over a widget still scrolls the board.</li>
+</ul>
+<div class="on-touch">
+<p>On a tablet with a pen (Apple Pencil, S Pen), with pencil mode on (<strong>Settings</strong>, <strong>Pencil</strong>, <strong>Draw with pencil and scroll with finger touch</strong>),
+the pencil draws and your finger never does: on a widget a finger selects and moves it by its
+edge, or scrolls the board. See <a href="settings.html">Board settings</a>.</p>
+</div>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>A viewer or a commenter has no mode buttons: they can scroll and look, and a commenter has the
+<strong>Comment</strong> tool (see <a href="sharing.html">Sharing and roles</a>).</li>
+<li><strong>Laser</strong> (in the tool bar's overflow list, on cloud boards) shows a pointer to everyone on the
+board while you drag; it changes nothing.</li>
+<li>On a phone the tool bar is at the bottom; the modes are the same.</li>
+</ul>
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="touch-and-mouse.html"><small>Previous</small>Touch, mouse, pen and keyboard</a>
+      <a class="next" href="smart-draw.html"><small>Next</small>Smart Draw and shape recognition</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

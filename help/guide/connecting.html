@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Connect shapes, sticky notes, task cards, code and markdown blocks with lines that follow them, and add or erase arrowheads.">
+<title>Connecting shapes and arrows - Lekh Help</title>
+<link rel="stylesheet" href="help.css?v=0ac588d034">
+<script src="help.js?v=3a886e12d6"></script>
+</head>
+<body data-topic="connecting">
+<a class="skip" href="#main">Skip to the topic</a>
+<header class="bar">
+  <button type="button" class="contents-btn" id="help-contents-btn" aria-controls="help-nav" aria-expanded="false">Contents</button>
+  <a class="brand" href="index.html">Lekh Help</a>
+  <div class="search" role="search">
+    <label class="vh" for="help-search">Search help</label>
+    <input type="search" id="help-search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-describedby="help-search-status">
+    <div class="results" id="help-results" hidden></div>
+    <p class="vh" id="help-search-status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" id="help-nav" aria-label="Help topics">
+    <ul><li><a href="index.html">Help home</a></li></ul>
+    <h2>Getting started</h2>
+    <ul><li><a href="whats-new.html">What's new: whiteboarding</a></li><li><a href="basics.html">Boards, the tool bar and menus</a></li><li><a href="touch-and-mouse.html">Touch, mouse, pen and keyboard</a></li><li><a href="input-modes.html">Select, Scroll, Pen, Smart Pen, Erase, Text</a></li></ul>
+    <h2>Diagramming</h2>
+    <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html" aria-current="page">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html">Board settings</a></li></ul>
+    <h2>Whiteboarding</h2>
+    <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Collaboration</h2>
+    <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
+    <h2>Reference</h2>
+    <ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="offline.html">On-device boards and working offline</a></li><li><a href="export.html">Export</a></li><li><a href="ai-mcp.html">Lekh with AI assistants (MCP)</a></li><li><a href="compatibility.html">Older app versions and newer boards</a></li></ul>
+  </nav>
+  <main id="main" class="topic">
+    <div class="input-switch" role="group" aria-label="Showing wording for">
+      <span class="input-switch-label">Showing:</span>
+      <button type="button" data-set-input="touch" aria-pressed="false">Touch</button>
+      <button type="button" data-set-input="mouse" aria-pressed="true">Mouse</button>
+    </div>
+    <h1>Connecting shapes and arrows</h1>
+    <p class="summary">Connect shapes, sticky notes, task cards, code and markdown blocks with lines that follow them, and add or erase arrowheads.</p>
+
+<p>A connection is a line from one object to another. It stays attached at both ends: move or resize
+either object and the line follows it. You make one by dragging from a connect handle, or by
+drawing a line between two objects in <strong>Smart Draw</strong>.</p>
+<h2 id="connect-handles">Connect with the handles</h2>
+<ol>
+<li>Choose <strong>Select</strong> and <span class="on-touch">tap</span><span class="on-mouse">click</span> a shape to select it. Four small circles, the <strong>connect handles</strong>,
+appear at the middle of its sides.</li>
+<li>Drag from a connect handle to another object. A preview of the line follows you, and over an
+object its end snaps to the nearest point of that object's outline.</li>
+<li>Let go over the object. The connection is made and selected.</li>
+</ol>
+<div class="on-touch">
+<p>Drag the handle with one finger. The handle is larger for a finger than for a mouse, so you do not
+have to hit its centre.</p>
+</div>
+<p>Let go on an empty part of the board instead, and a list of shapes opens beside the point: <span class="on-touch">tap</span><span class="on-mouse">click</span>
+one to place it there, already connected. Close the list without choosing (<strong>Close</strong>, Escape or a
+<span class="on-touch">tap</span><span class="on-mouse">click</span> outside it) and you get a connection whose far end is free at that point; drag that end onto
+an object later to attach it.</p>
+<p>Drag a handle out and back onto the same shape to make a <strong>self-loop</strong>, a line that leaves the
+shape and comes back to it.</p>
+<p>New connections use the type and arrowhead you set in <strong>Settings</strong> › <strong>Connector</strong> (see
+<a href="#change-it">Change it</a>).</p>
+<h2 id="smart-draw">Connect in Smart Draw</h2>
+<p>In <strong>Smart Draw</strong> (Smart Pen) mode, draw a line that starts inside one shape and ends inside
+another. Smart Draw replaces your stroke with a connection, and follows its form: a roughly
+straight stroke gives a straight line, a stroke with right-angle turns gives an elbow line, and a
+curved stroke gives a curve. The new connection gets the <strong>Default Arrow</strong> at its end.</p>
+<div class="imgs"><figure><img src="../mainhelp/help_connect_1_a.png" alt="A roughly straight stroke drawn from one circle to another" loading="lazy"></figure><figure><img src="../mainhelp/help_connect_1_b.png" alt="The straight connection with an arrowhead that Smart Draw makes from it" loading="lazy"></figure></div>
+<div class="imgs"><figure><img src="../mainhelp/help_connect_2_a.png" alt="A stroke going right, then down to a lower circle" loading="lazy"></figure><figure><img src="../mainhelp/help_connect_2_b.png" alt="An elbow connection with one right-angle bend" loading="lazy"></figure></div>
+<div class="imgs"><figure><img src="../mainhelp/help_connect_3_a.png" alt="A stroke going down, then right to a lower circle" loading="lazy"></figure><figure><img src="../mainhelp/help_connect_3_b.png" alt="An elbow connection that goes down, then right" loading="lazy"></figure></div>
+<div class="imgs"><figure><img src="../mainhelp/help_connect_4_a.png" alt="A stroke going right, down, then right again" loading="lazy"></figure><figure><img src="../mainhelp/help_connect_4_b.png" alt="An elbow connection with two bends" loading="lazy"></figure></div>
+<div class="imgs"><figure><img src="../mainhelp/help_connect_5_a.png" alt="A stroke going down, right, then down again" loading="lazy"></figure><figure><img src="../mainhelp/help_connect_5_b.png" alt="An elbow connection that goes down, right and down" loading="lazy"></figure></div>
+<div class="imgs"><figure><img src="../mainhelp/help_connect_6_a.png" alt="An arched stroke from one circle over to another" loading="lazy"></figure><figure><img src="../mainhelp/help_connect_6_b.png" alt="A curved connection arching between the circles" loading="lazy"></figure></div>
+<div class="imgs"><figure><img src="../mainhelp/help_connect_7_a.png" alt="A U-shaped stroke from under one circle to under the other" loading="lazy"></figure><figure><img src="../mainhelp/help_connect_7_b.png" alt="A U-shaped elbow connection below the two circles" loading="lazy"></figure></div>
+<div class="imgs"><figure><img src="../mainhelp/help_connect_8_a.png" alt="A stroke out to the right of one circle and back to the circle below it" loading="lazy"></figure><figure><img src="../mainhelp/help_connect_8_b.png" alt="A bracket-shaped elbow connection on the right of the two circles" loading="lazy"></figure></div>
+<p>A stroke that leaves a shape, goes round outside it and comes back to the same shape becomes a
+self-loop.</p>
+<p>If your strokes stay as lines, check that <strong>Recognize connections</strong> is on in <strong>Settings</strong> ›
+<strong>Misc</strong>.</p>
+<h2 id="arrowheads">Draw and erase arrowheads</h2>
+<p>In <strong>Smart Draw</strong>, draw a small arrowhead at the end of a line or connection:</p>
+<ul>
+<li>a small open <strong>&gt;</strong> gives a regular arrowhead;</li>
+<li>a small closed triangle gives a solid arrowhead.</li>
+</ul>
+<div class="imgs"><figure><img src="../mainhelp/help_arrow_draw_a.png" alt="A small open arrowhead drawn at the end of a line" loading="lazy"></figure><figure><img src="../mainhelp/help_arrow_draw_b.png" alt="The line with a regular arrowhead" loading="lazy"></figure></div>
+<div class="imgs"><figure><img src="../mainhelp/help_arrow_draw_solid_a.png" alt="A small closed triangle drawn at the end of a line" loading="lazy"></figure><figure><img src="../mainhelp/help_arrow_draw_solid_b.png" alt="The line with a solid arrowhead" loading="lazy"></figure></div>
+<p>To erase an arrowhead, draw a short stroke across it. The line stays; only the arrowhead goes.</p>
+<div class="imgs"><figure><img src="../mainhelp/help_arrow_delete_1.png" alt="A short stroke drawn across a regular arrowhead" loading="lazy"></figure><figure><img src="../mainhelp/help_arrow_delete_b.png" alt="The line without its arrowhead" loading="lazy"></figure></div>
+<div class="imgs"><figure><img src="../mainhelp/help_arrow_delete_a.png" alt="A short stroke drawn across a solid arrowhead" loading="lazy"></figure><figure><img src="../mainhelp/help_arrow_delete_b.png" alt="The line without its arrowhead" loading="lazy"></figure></div>
+<h2 id="what-connects">What you can connect</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Object</th>
+<th>Connects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shapes from Smart Draw and the Shape Library</td>
+<td>Yes, except open lines and curves</td>
+</tr>
+<tr>
+<td>Sticky notes, frames and text grids</td>
+<td>Yes, like a shape</td>
+</tr>
+<tr>
+<td>Task cards</td>
+<td>Yes, on the board or in a kanban column</td>
+</tr>
+<tr>
+<td>Code blocks and markdown blocks</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Mind map nodes and org chart cards</td>
+<td>Their own way (below)</td>
+</tr>
+<tr>
+<td>Kanban boards, polls, voting, timers, sticky banks</td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+<p>A connection to a task card, a code block or a markdown block ends on the edge of its box and
+follows it when it moves. A task card keeps its connections when you drag it into a kanban column,
+between columns and back out onto the board.</p>
+<p>Connect a sticky note, task card, code block or markdown block with its connect handles, or draw
+in Smart Draw from a shape and end on it. A Smart Draw stroke cannot <strong>start</strong> on a task card, code
+block or markdown block: on those the board shows <strong>Drawing on this tool is not allowed</strong>. Start the
+stroke on the other object, or use the connect handles.</p>
+<p>Kanban boards, polls, voting, timers and sticky banks have no connect handles, and a line drawn to
+one stays a plain line.</p>
+<h3 id="maps">Mind maps and org charts</h3>
+<p>Mind maps and org charts draw their own branch lines: you never connect their nodes by hand. A
+selected node shows <strong>+</strong> handles instead of connect handles. <span class="on-touch">Tap</span><span class="on-mouse">Click</span> a <strong>+</strong> to add a child or a
+sibling, and drag a node onto another node to move it there; the branch lines follow. See
+<a href="mind-maps.html">Mind maps</a> and <a href="org-charts.html">Org charts and user cards</a>.</p>
+<p>You can still point a connection at a node from outside the map: drag a connect handle of another
+shape onto the node, or draw from that shape to the node in Smart Draw.</p>
+<h2 id="ends">Move or reattach an end</h2>
+<p>Select a connection, then drag one of its end handles:</p>
+<ul>
+<li>onto another object, to attach that end there;</li>
+<li>onto an empty part of the board, to leave that end free at that point.</li>
+</ul>
+<p>A connection with one free end moves with the object it is still attached to. A connection with
+no object at either end can be selected and moved like a shape.</p>
+<p>When you delete an object, its connections stay on the board with a free end where the object was.</p>
+<h2 id="change-it">Change it</h2>
+<p>Select a connection and <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Connection And Arrows</strong> in the selection menu:</p>
+<ul>
+<li>Curve, Straight or Orthogonal (an elbow line) changes the type of line. A self-loop has no
+Straight.</li>
+<li>The two arrow cells set the start and end arrowheads; <span class="on-touch">tap</span><span class="on-mouse">click</span> one to choose from every arrowhead,
+or none.</li>
+<li><strong>Swap arrows</strong> exchanges the start and end arrowheads.</li>
+</ul>
+<p>Colour, thickness and dashes are in the selection menu's style items, as for any shape (see
+<a href="editing-shapes.html">Selecting, styling and reshaping shapes</a>). <span class="on-touch">Double tap</span><span class="on-mouse">Double click</span> a connection to add
+text on it (see <a href="text.html">Adding text</a>).</p>
+<p>Settings for new connections are under the <strong>Settings</strong> gear at the top of the board:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Connector</strong> › <strong>Default Connector</strong></td>
+<td>The type of line the connect handles make: Curve, Straight or Orthogonal</td>
+</tr>
+<tr>
+<td><strong>Connector</strong> › <strong>Default Arrow</strong></td>
+<td>The arrowhead at the end of a new connection: None, Regular or Solid</td>
+</tr>
+<tr>
+<td><strong>Connector</strong> › <strong>Show connection handles</strong></td>
+<td>Shows or hides the connect handles on a selected shape</td>
+</tr>
+<tr>
+<td><strong>Misc</strong> › <strong>Recognize connections</strong></td>
+<td>Lets Smart Draw turn a line between two shapes into a connection</td>
+</tr>
+<tr>
+<td><strong>Misc</strong> › <strong>Gap between shape and connection line</strong></td>
+<td>Leaves a small gap between a connection's end and the shape</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li><strong>Locked objects:</strong> a locked object shows no connect handles, and you cannot attach a new
+connection to it, by handle, by dragging an end or in Smart Draw. Connections already attached
+stay. See <a href="locking.html">Locking objects</a>.</li>
+<li><strong>Viewers and commenters</strong> cannot make or change connections.</li>
+<li><strong>Groups:</strong> a connection ends on one shape in a group, never on the group as a whole.</li>
+<li><strong>Phones:</strong> everything here works with a finger; select a shape first, then drag a connect
+handle.</li>
+</ul>
+
+    <nav class="prevnext" aria-label="Previous and next topic">
+      <a class="prev" href="smart-draw.html"><small>Previous</small>Smart Draw and shape recognition</a>
+      <a class="next" href="editing-shapes.html"><small>Next</small>Selecting, styling and reshaping shapes</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>
