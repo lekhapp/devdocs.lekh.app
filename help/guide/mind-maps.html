@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="07641e25f9">
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="e8c02c5709">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -46,7 +46,9 @@
 <p><button type="button" class="video-btn" data-help-video="widget_mindmap" data-hosted="true" data-src="https://assets.lekh.app/help/videos/v1/widget_mindmap.mp4" data-captions="https://assets.lekh.app/help/videos/v1/widget_mindmap.json">Watch video: Using mind maps <span class="len">(0:59)</span></button></p>
 
 <p>A mind map is a tree of ideas: a <strong>central topic</strong> in the middle, branches around it, and branches
-of those branches. The map keeps itself tidy: add, move or remove a node and the others make room.</p>
+of those branches. The map keeps itself tidy: add, move or remove a node and the others make room.
+Each branch that leaves the central topic has its own colour, and each topic is just as big as its
+text.</p>
 <h2 id="add-a-mind-map">Add it</h2>
 <p>Open <strong>Tools</strong> and <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Mind map</strong> under <strong>Structure</strong> (or drag it to the spot you want). See
 <a href="tools-panel.html">The Tools panel</a>.</p>
@@ -56,7 +58,8 @@ pressed.</p>
 idea, then press Escape. The new map grows on both sides.</p>
 <h2 id="use-it">Use it</h2>
 <h3 id="plus-handles">Add children and siblings: the + handles</h3>
-<p>Select a node. Small <strong>+</strong> handles show around it in place of the usual connection handles:</p>
+<p>Select a node. Small <strong>+</strong> handles show around it in place of the usual connection handles, on
+every node, however small it is on screen:</p>
 <ul>
 <li><strong>+</strong> on the side away from the central topic adds a <strong>child</strong>: a new node one level out.</li>
 <li><strong>+</strong> below adds a <strong>sibling</strong> after the node; <strong>+</strong> above, a sibling before it.</li>
@@ -76,13 +79,19 @@ topic has no siblings: Enter there edits its text. See <a href="#keys">Keys</a>.
 </div>
 <h3 id="edit-text">Edit a node's text</h3>
 <p><span class="on-touch">Double tap</span><span class="on-mouse">Double click</span> a node and type. Press Escape, or <span class="on-touch">tap</span><span class="on-mouse">click</span> outside it, to finish.</p>
+<p>A topic fits its text. While you type, the text box grows with your text; when you finish, the node
+takes the size of its text and the map makes room. A long text wraps onto more lines, so a topic
+never gets very wide. A new topic starts small and grows as you type. Changing the text size or
+font resizes the node too.</p>
 <div class="on-mouse">
 <p>With a node selected, just start typing: the text is added at the end. <span class="on-apple">⌘</span><span class="on-other">Ctrl</span> + Enter opens the text
 for editing too.</p>
 </div>
 <p>A node keeps its own colour, line and text style: change them with the selection menu, as for any
 shape (<strong>Fill Color</strong>, <strong>Line Style</strong>, <strong>Text Style</strong>, <strong>Text Color</strong>; on a phone some of them are
-under <strong>More</strong>). See <a href="editing-shapes.html">Editing shapes</a>.</p>
+under <strong>More</strong>). See <a href="editing-shapes.html">Editing shapes</a>. <strong>Fill Color</strong> is there only while
+<a href="#node-bounds">Show node bounds</a> is on: without the outline, a topic has no box to fill.</p>
+<p>If you resize a topic by hand, it keeps that size until you next edit its text.</p>
 <h3 id="fold">Fold and unfold a branch</h3>
 <p>A node with children has a small round chip on its outer side. <span class="on-touch">Tap</span><span class="on-mouse">Click</span> <strong>−</strong> to hide its branch; the
 chip then shows <strong>+</strong> and the number of hidden nodes (&quot;+3&quot;). <span class="on-touch">Tap</span><span class="on-mouse">Click</span> it to show them again. The <strong>−</strong>
@@ -126,10 +135,13 @@ step.</p>
 <p>Select a node and <span class="on-touch">tap</span><span class="on-mouse">click</span> <strong>Properties</strong> in its selection menu, or <span class="on-touch">long press</span><span class="on-mouse">right click</span> the node and choose
 <strong>Properties</strong>. The popup opens beside the node; when there is no room, as on a phone, it opens in
 the middle with an <strong>X</strong> to close it. Each change is one undo step.</p>
-<p>The <strong>Node</strong> section is there when the node has children:</p>
+<p>The <strong>Node</strong> section has:</p>
 <ul>
-<li><strong>Collapse children</strong>: folds or unfolds this node's branch, like its chip. On the central topic it
-is <strong>Collapse left</strong> and <strong>Collapse right</strong>, one for each side that has branches.</li>
+<li><strong>Collapse children</strong> (when the node has children): folds or unfolds this node's branch, like its
+chip. On the central topic it is <strong>Collapse left</strong> and <strong>Collapse right</strong>, one for each side that
+has branches.</li>
+<li><strong>Branch color</strong> (any node but the central topic, while <strong>Colored branches</strong> is on): <span class="on-touch">tap</span><span class="on-mouse">click</span> a
+colour to recolour this node's whole branch. See <a href="#branch-colors">Branch colours</a>.</li>
 </ul>
 <p>The <strong>Map</strong> section changes the whole map:</p>
 <ul>
@@ -137,10 +149,34 @@ is <strong>Collapse left</strong> and <strong>Collapse right</strong>, one for e
 <strong>Up</strong>.</li>
 <li><strong>Line style</strong>: the branches: <strong>Curved</strong> (the default), <strong>Straight</strong> or <strong>Elbow</strong>.</li>
 <li><strong>Auto layout</strong>: on, the map arranges its nodes itself; off, nodes stay where you put them.</li>
+<li><strong>Show node bounds</strong>: off (the default), a topic shows only its text, with no outline around it;
+on, every topic has its rounded outline. The central topic always keeps its outline, and stickies
+and shapes in the map keep theirs.</li>
+<li><strong>Colored branches</strong>: on (the default), each branch has its own colour; off, every branch line is
+the default colour. Turn it on again and the colours come back.</li>
 <li><strong>Tidy up</strong>: arranges the nodes once, neatly.</li>
 <li><strong>Select whole map</strong>: selects the whole map and closes the popup, ready to move, copy or delete it.</li>
 <li><strong>Detach from map</strong>: takes this node (with its branch) out of the map as free objects. The central
 topic cannot be detached.</li>
+</ul>
+<h3 id="node-bounds">Show node bounds</h3>
+<p>A new mind map shows its topics as text only, without an outline, so the map looks light. The
+central topic keeps its outline. To give every topic its rounded outline, turn <strong>Show node bounds</strong>
+on in the <strong>Map</strong> section of <a href="#properties">Properties</a>. A topic without an outline is still
+selected when you <span class="on-touch">tap</span><span class="on-mouse">click</span> anywhere in its area.</p>
+<h3 id="branch-colors">Branch colours</h3>
+<p>With <strong>Colored branches</strong> on (the default), each branch that leaves the central topic gets its own
+colour, and every line in that branch is drawn in it. A new branch takes the next of eight colours
+(red, orange, amber, green, teal, blue, purple, pink) that its neighbours do not use yet. The
+colour is on the lines only: nodes and their text keep their own colours, and the colours show in
+exports too.</p>
+<ul>
+<li>To change a branch's colour, select any node in it (not the central topic), open
+<a href="#properties">Properties</a> and pick a <strong>Branch color</strong>. The whole branch changes, in one undo step.</li>
+<li>Move a node under another branch and it takes that branch's colour. Move it straight under the
+central topic and it keeps the colour it had.</li>
+<li>Turn <strong>Colored branches</strong> off to draw every line in the default colour. Your branch colours are
+kept for when you turn it on again.</li>
 </ul>
 <h2 id="good-to-know">Good to know</h2>
 <ul>
@@ -153,7 +189,6 @@ deleted, but you can still add children under it. Lock the whole map (<strong>Se
 <li>Nodes of a map cannot be grouped with other objects.</li>
 <li>To connect a node to something outside the map, draw a connector with Smart Draw or a connector
 from the Shape Library. See <a href="connecting.html">Connecting shapes and arrows</a>.</li>
-<li>On a small node, zoomed far out, the <strong>+</strong> handles are not shown; zoom in to use them.</li>
 <li>Org charts work the same way, with people cards: see <a href="org-charts.html">Org charts and user cards</a>.</li>
 </ul>
 <h2 id="keys">Keys</h2>
