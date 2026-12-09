@@ -1,0 +1,1 @@
+var e=`/assets/recognizer.worker-BTP96IjK.js`;export{e as default};
