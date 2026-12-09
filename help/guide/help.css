@@ -172,6 +172,14 @@ table.shortcuts td:first-child { white-space: nowrap; width: 40%; }
 .prevnext .next { margin-left: auto; text-align: right; }
 .prevnext small { color: var(--muted); }
 
+/* Two columns from 700 px: the brand sits over the contents list and the search box over the
+   topic column (same left edge and width as the topic text), not at the far right of the window */
+@media (min-width: 700px) {
+  .bar { padding-left: 0; padding-right: 0; gap: 0; }
+  .brand { flex: 0 0 240px; width: 240px; padding-left: 16px; }
+  .search { margin-left: 24px; margin-right: 24px; max-width: 672px; }
+}
+
 /* Phones: one column below 700 px, Contents opens as a full-height list */
 @media (max-width: 699.98px) {
   .contents-btn { display: inline-flex; align-items: center; }
