@@ -1,0 +1,1 @@
+var e=`/assets/recognizer.worker-DXEbQkzK.js`;export{e as default};
