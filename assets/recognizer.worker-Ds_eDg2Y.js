@@ -1,0 +1,1 @@
+var e=`/assets/recognizer.worker-CuRcBc9k.js`;export{e as default};

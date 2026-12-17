@@ -1,3 +1,2 @@
-githash: c5153a4
-lekhjs:  6827265
-built:   2026-12-11T13:04:26+00:00
+githash: lekhboard-capacitor 1ebea62, lekhboardwebapp 2e39ce7, lekhjs a513afd
+built:   2026-12-17T09:47:52Z
