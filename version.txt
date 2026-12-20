@@ -1,2 +1,2 @@
-githash: lekhboard-capacitor 1ebea62, lekhboardwebapp 2e39ce7, lekhjs a513afd
-built:   2026-12-17T09:47:52Z
+githash: lekhboard-capacitor 58ec1de, lekhboardwebapp 905146b + cp_web, lekhjs 02ff139
+built:   2026-12-20T04:00:34Z
