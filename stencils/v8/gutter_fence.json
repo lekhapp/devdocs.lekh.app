@@ -1,0 +1,939 @@
+{
+ "library": [
+  {
+   "name": "Gutter and Fence",
+   "id": "lekh.fitting",
+   "category": "Gutter and Fence",
+   "group": "Trades",
+   "objects": [
+    {
+     "template": {
+      "id": "lekh.fitting.downspout",
+      "name": "Downspout",
+      "data": [
+       "0",
+       "-h/2",
+       "0",
+       "h/2",
+       "13",
+       "0"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3",
+        "style": {
+         "strokepaint": {
+          "type": 2,
+          "color": -1
+         },
+         "strokewidth": 11
+        }
+       },
+       {
+        "path": "M 0 1 L 2 3",
+        "style": {
+         "strokewidth": 7
+        }
+       },
+       {
+        "path": "E 0 1 4 4 5",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1
+         },
+         "strokewidth": 2.5
+        }
+       },
+       {
+        "path": "E 2 3 4 4 5",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1
+         },
+         "strokewidth": 2.5
+        }
+       }
+      ],
+      "no_fill": "0 1",
+      "texts": [
+       {
+        "text": "",
+        "external": "right",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -16081521
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 8.5,
+       "height": 340.16
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 30,
+       "height": 100
+      },
+      "online": "on",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":75,\"height\":3000,\"length\":3000,\"kind\":\"downspout\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "downpipe drainpipe rainwater leader"
+     },
+     "params": {
+      "width": 8.5,
+      "height": 340.16
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.fitting.outlet",
+      "name": "Gutter outlet",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.05",
+       "-w*0.5",
+       "-h*0.05",
+       "-w*0.225",
+       "-h*0.05",
+       "w*0.225",
+       "-h*0.05",
+       "w*0.15",
+       "h*0.5",
+       "-w*0.15",
+       "h*0.5"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11 L 12 13 L 14 15 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       }
+      ],
+      "texts": [
+       {
+        "text": "",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -16745729
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 22.68,
+       "height": 22.68
+      },
+      "online": "on",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":200,\"height\":200,\"length\":0,\"kind\":\"outlet\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "drop connector rainwater"
+     },
+     "params": {
+      "width": 22.68,
+      "height": 22.68
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.fitting.endcap",
+      "name": "End cap",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.16667",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.34",
+       "w*0.5",
+       "h*0.34",
+       "w*0.5",
+       "h*0.5",
+       "w*0.16667",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 Q 4 5 6 7 L 8 9 Q 10 11 12 13 L 14 15 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -2495489
+         },
+         "strokewidth": 2
+        }
+       }
+      ],
+      "texts": [
+       {
+        "text": "",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -16745729
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 6.8,
+       "height": 14.17
+      },
+      "online": "on",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":60,\"height\":125,\"length\":0,\"kind\":\"end cap\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "gutter stop end"
+     },
+     "params": {
+      "width": 6.8,
+      "height": 14.17
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.fitting.gutterjoint",
+      "name": "Gutter joint",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "0",
+       "-h*0.5",
+       "0",
+       "h*0.5"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -2495489
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11",
+        "style": {
+         "strokewidth": 1.2,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       }
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "text": "",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -16745729
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 17.01,
+       "height": 14.17
+      },
+      "online": "on",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":150,\"height\":125,\"length\":0,\"kind\":\"joint\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "union connector bracket"
+     },
+     "params": {
+      "width": 17.01,
+      "height": 14.17
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.fitting.gate",
+      "name": "Gate",
+      "data": [
+       "-w*0.5*(1-2*hinge)",
+       "-h/2*(1-2*flip)",
+       "w*0.5*(1-2*hinge)",
+       "-h/2*(1-2*flip)",
+       "w*0.5*(1-2*hinge)",
+       "h/2*(1-2*flip)",
+       "-w*0.5*(1-2*hinge)",
+       "h/2*(1-2*flip)",
+       "-w*0.5*(1-2*hinge)",
+       "w*1*(1-2*flip)",
+       "-w*0.23478*(1-2*hinge)",
+       "w*1*(1-2*flip)",
+       "w*0.01957*(1-2*hinge)",
+       "w*0.89464*(1-2*flip)",
+       "w*0.20711*(1-2*hinge)",
+       "w*0.70711*(1-2*flip)",
+       "w*0.39464*(1-2*hinge)",
+       "w*0.51957*(1-2*flip)",
+       "w*0.5*(1-2*hinge)",
+       "w*0.26522*(1-2*flip)",
+       "w*0.5*(1-2*hinge)",
+       "0",
+       "-w*0.5*(1-2*hinge)",
+       "0",
+       "0.01",
+       "-(w*0.5+min(12,w*0.12)/2)",
+       "0",
+       "min(12,w*0.12)",
+       "0",
+       "(w*0.5+min(12,w*0.12)/2)",
+       "0",
+       "0",
+       "-18*(1-2*flip)",
+       "w",
+       "24",
+       "-a"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 0
+        }
+       },
+       {
+        "path": "M 8 9 C 10 11 12 13 14 15 C 16 17 18 19 20 21",
+        "style": {
+         "strokewidth": 1,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       },
+       {
+        "path": "M 22 23 L 8 9",
+        "style": {
+         "strokewidth": 3
+        }
+       },
+       {
+        "path": "R 25 26 27 27 24 24 28",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -11849960
+         },
+         "strokewidth": 0
+        }
+       },
+       {
+        "path": "R 29 30 27 27 24 24 28",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -11849960
+         },
+         "strokewidth": 0
+        }
+       }
+      ],
+      "no_fill": "1 2",
+      "bound": "M 0 1 L 2 3 L 20 21 L 14 15 L 8 9 Z",
+      "primitive_for_distance": true,
+      "primitive_for_inside": true,
+      "primitive_for_intersection": true,
+      "texts": [
+       {
+        "location": "31 32 33 34 35",
+        "text": "Gate",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -11849960
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 136.06,
+       "height": 11.34
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 60,
+       "height": 120,
+       "text": "\n"
+      },
+      "online": "open",
+      "params": {
+       "flip": {
+        "value": 0,
+        "display": "Other side",
+        "order": 1,
+        "editor": {
+         "type": 1,
+         "min": 0,
+         "max": 1
+        }
+       },
+       "hinge": {
+        "value": 0,
+        "display": "Hinge at the other end",
+        "order": 2,
+        "editor": {
+         "type": 1,
+         "min": 0,
+         "max": 1
+        }
+       },
+       "real": {
+        "value": "{\"version\":1,\"width\":1200,\"height\":1200,\"length\":0,\"kind\":\"gate\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "garden fence entrance single"
+     },
+     "params": {
+      "width": 136.06,
+      "height": 11.34
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.fitting.gatedouble",
+      "name": "Double gate",
+      "data": [
+       "-w*0.5",
+       "-h/2*(1-2*flip)",
+       "w*0.5",
+       "-h/2*(1-2*flip)",
+       "w*0.5",
+       "h/2*(1-2*flip)",
+       "-w*0.5",
+       "h/2*(1-2*flip)",
+       "-w*0.5",
+       "w*0.5*(1-2*flip)",
+       "-w*0.36739",
+       "w*0.5*(1-2*flip)",
+       "-w*0.24021",
+       "w*0.44732*(1-2*flip)",
+       "-w*0.14645",
+       "w*0.35355*(1-2*flip)",
+       "-w*0.05268",
+       "w*0.25979*(1-2*flip)",
+       "0",
+       "w*0.13261*(1-2*flip)",
+       "0",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "w*0.5*(1-2*flip)",
+       "w*0.36739",
+       "w*0.5*(1-2*flip)",
+       "w*0.24021",
+       "w*0.44732*(1-2*flip)",
+       "w*0.14645",
+       "w*0.35355*(1-2*flip)",
+       "w*0.05268",
+       "w*0.25979*(1-2*flip)",
+       "w*0.5",
+       "0",
+       "0.01",
+       "-(w*0.5+min(12,w*0.12)/2)",
+       "0",
+       "min(12,w*0.12)",
+       "0",
+       "(w*0.5+min(12,w*0.12)/2)",
+       "0",
+       "0",
+       "-18*(1-2*flip)",
+       "w",
+       "24",
+       "-a"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 0
+        }
+       },
+       {
+        "path": "M 8 9 C 10 11 12 13 14 15 C 16 17 18 19 20 21",
+        "style": {
+         "strokewidth": 1,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       },
+       {
+        "path": "M 22 23 L 8 9",
+        "style": {
+         "strokewidth": 3
+        }
+       },
+       {
+        "path": "M 24 25 C 26 27 28 29 30 31 C 32 33 18 19 20 21",
+        "style": {
+         "strokewidth": 1,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       },
+       {
+        "path": "M 34 35 L 24 25",
+        "style": {
+         "strokewidth": 3
+        }
+       },
+       {
+        "path": "R 37 38 39 39 36 36 40",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -11849960
+         },
+         "strokewidth": 0
+        }
+       },
+       {
+        "path": "R 41 42 39 39 36 36 40",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -11849960
+         },
+         "strokewidth": 0
+        }
+       }
+      ],
+      "no_fill": "1 2 3 4",
+      "bound": "M 0 1 L 2 3 L 24 25 L 30 31 L 20 21 L 14 15 L 8 9 Z",
+      "primitive_for_distance": true,
+      "primitive_for_inside": true,
+      "primitive_for_intersection": true,
+      "texts": [
+       {
+        "location": "43 44 45 46 47",
+        "text": "Gate",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -11849960
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 340.16,
+       "height": 11.34
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 100,
+       "height": 100,
+       "text": "\n"
+      },
+      "online": "open",
+      "params": {
+       "flip": {
+        "value": 0,
+        "display": "Other side",
+        "order": 1,
+        "editor": {
+         "type": 1,
+         "min": 0,
+         "max": 1
+        }
+       },
+       "real": {
+        "value": "{\"version\":1,\"width\":3000,\"height\":1800,\"length\":0,\"kind\":\"gate\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "drive entrance two leaves"
+     },
+     "params": {
+      "width": 340.16,
+      "height": 11.34
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.fitting.gatesliding",
+      "name": "Sliding gate",
+      "data": [
+       "-w*0.5",
+       "-h/2*(1-2*flip)",
+       "w*0.5",
+       "-h/2*(1-2*flip)",
+       "w*0.5",
+       "h/2*(1-2*flip)",
+       "-w*0.5",
+       "h/2*(1-2*flip)",
+       "-w*0.5*(1-2*hinge)",
+       "9*(1-2*flip)",
+       "w*0.62*(1-2*hinge)",
+       "9*(1-2*flip)",
+       "w*1.5*(1-2*hinge)",
+       "9*(1-2*flip)",
+       "0.01",
+       "-(w*0.5+min(12,w*0.12)/2)",
+       "0",
+       "min(12,w*0.12)",
+       "0",
+       "(w*0.5+min(12,w*0.12)/2)",
+       "0",
+       "0",
+       "-18*(1-2*flip)",
+       "w",
+       "24",
+       "-a"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 0
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11",
+        "style": {
+         "strokewidth": 3
+        }
+       },
+       {
+        "path": "M 10 11 L 12 13",
+        "style": {
+         "strokewidth": 1,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       },
+       {
+        "path": "R 15 16 17 17 14 14 18",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -11849960
+         },
+         "strokewidth": 0
+        }
+       },
+       {
+        "path": "R 19 20 17 17 14 14 18",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -11849960
+         },
+         "strokewidth": 0
+        }
+       }
+      ],
+      "no_fill": "1 2",
+      "texts": [
+       {
+        "location": "21 22 23 24 25",
+        "text": "Gate",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -11849960
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 340.16,
+       "height": 11.34
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 50,
+       "height": 150,
+       "text": "\n"
+      },
+      "online": "open",
+      "params": {
+       "flip": {
+        "value": 0,
+        "display": "Other side",
+        "order": 1,
+        "editor": {
+         "type": 1,
+         "min": 0,
+         "max": 1
+        }
+       },
+       "hinge": {
+        "value": 0,
+        "display": "Hinge at the other end",
+        "order": 2,
+        "editor": {
+         "type": 1,
+         "min": 0,
+         "max": 1
+        }
+       },
+       "real": {
+        "value": "{\"version\":1,\"width\":3000,\"height\":1800,\"length\":0,\"kind\":\"gate\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "drive entrance rolling"
+     },
+     "params": {
+      "width": 340.16,
+      "height": 11.34
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.fitting.post",
+      "name": "Fence post",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -11849960
+         },
+         "strokewidth": 0
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -11849960
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 11.34,
+       "height": 11.34
+      },
+      "online": "on",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":100,\"height\":100,\"length\":0,\"kind\":\"post\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "stake corner end square"
+     },
+     "params": {
+      "width": 11.34,
+      "height": 11.34
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.fitting.postround",
+      "name": "Round post",
+      "data": [
+       "0",
+       "0",
+       "w*1",
+       "h*1",
+       "0"
+      ],
+      "draw": [
+       {
+        "path": "E 0 1 2 3 4",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -11849960
+         },
+         "strokewidth": 0
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -11849960
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 11.34,
+       "height": 11.34
+      },
+      "online": "on",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":100,\"height\":100,\"length\":0,\"kind\":\"post\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "stake pole"
+     },
+     "params": {
+      "width": 11.34,
+      "height": 11.34
+     }
+    }
+   ]
+  }
+ ]
+}

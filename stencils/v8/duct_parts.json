@@ -1,0 +1,491 @@
+{
+ "library": [
+  {
+   "name": "Duct Parts",
+   "id": "lekh.ductpart",
+   "category": "Duct Parts",
+   "group": "Trades",
+   "objects": [
+    {
+     "template": {
+      "id": "lekh.ductpart.hood",
+      "name": "Hood",
+      "data": [
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.16667",
+       "-h*0.5",
+       "w*0.16667",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 2.5
+        }
+       }
+      ],
+      "texts": [
+       {
+        "text": "Hood",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2103828
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -11838870
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 136.06,
+       "height": 79.37
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":1200,\"height\":700,\"length\":0,\"kind\":\"hood\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "capture canopy extractor"
+     },
+     "params": {
+      "width": 136.06,
+      "height": 79.37
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductpart.filter",
+      "name": "Filter",
+      "data": [
+       "0",
+       "0",
+       "w*1",
+       "h*1",
+       "w*0.045",
+       "h*0.05488",
+       "0",
+       "-w*0.364",
+       "-h*0.3561",
+       "w*0.364",
+       "h*0.35366",
+       "-w*0.364",
+       "-h*0.12317",
+       "w*0.127",
+       "h*0.35366",
+       "-w*0.118",
+       "-h*0.3561",
+       "w*0.364",
+       "h*0.10976",
+       "-w*0.364",
+       "h*0.10976",
+       "-w*0.118",
+       "h*0.35366",
+       "w*0.127",
+       "-h*0.3561",
+       "w*0.364",
+       "-h*0.12317"
+      ],
+      "draw": [
+       {
+        "path": "R 0 1 2 3 4 5 6",
+        "style": {
+         "strokewidth": 2.5
+        }
+       },
+       {
+        "path": "M 7 8 L 9 10 M 11 12 L 13 14 M 15 16 L 17 18 M 19 20 L 21 22 M 23 24 L 25 26",
+        "style": {
+         "strokepaint": {
+          "type": 2,
+          "color": -7432285
+         },
+         "strokewidth": 2.5
+        }
+       }
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "text": "Filter",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -13421773
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 113.39,
+       "height": 92.98
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":1000,\"height\":820,\"length\":0,\"kind\":\"filter\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "dust collector bag cartridge"
+     },
+     "params": {
+      "width": 113.39,
+      "height": 92.98
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductpart.fan",
+      "name": "Fan",
+      "data": [
+       "0",
+       "0",
+       "w*1",
+       "h*1",
+       "0",
+       "-w*0.1125",
+       "-h*0.2375",
+       "-w*0.025",
+       "-h*0.4125",
+       "w*0.1375",
+       "-h*0.4125",
+       "w*0.25",
+       "-h*0.2625",
+       "w*0.1375",
+       "-h*0.075",
+       "w*0.2375",
+       "-h*0.1125",
+       "w*0.4125",
+       "-h*0.025",
+       "w*0.4125",
+       "h*0.1375",
+       "w*0.2625",
+       "h*0.25",
+       "w*0.075",
+       "h*0.1375",
+       "w*0.1125",
+       "h*0.2375",
+       "w*0.025",
+       "h*0.4125",
+       "-w*0.1375",
+       "h*0.4125",
+       "-w*0.25",
+       "h*0.2625",
+       "-w*0.1375",
+       "h*0.075",
+       "-w*0.2375",
+       "h*0.1125",
+       "-w*0.4125",
+       "h*0.025",
+       "-w*0.4125",
+       "-h*0.1375",
+       "-w*0.2625",
+       "-h*0.25",
+       "-w*0.075",
+       "-h*0.1375"
+      ],
+      "draw": [
+       {
+        "path": "E 0 1 2 3 4",
+        "style": {
+         "strokewidth": 2.5
+        }
+       },
+       {
+        "path": "M 0 1 C 5 6 7 8 9 10 C 11 12 13 14 0 1 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -4734001
+         },
+         "strokewidth": 1.5
+        }
+       },
+       {
+        "path": "M 0 1 C 15 16 17 18 19 20 C 21 22 23 24 0 1 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -4734001
+         },
+         "strokewidth": 1.5
+        }
+       },
+       {
+        "path": "M 0 1 C 25 26 27 28 29 30 C 31 32 33 34 0 1 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -4734001
+         },
+         "strokewidth": 1.5
+        }
+       },
+       {
+        "path": "M 0 1 C 35 36 37 38 39 40 C 41 42 43 44 0 1 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -4734001
+         },
+         "strokewidth": 1.5
+        }
+       }
+      ],
+      "texts": [
+       {
+        "text": "Fan",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -13421773
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 90.71,
+       "height": 90.71
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":800,\"height\":800,\"length\":0,\"kind\":\"fan\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "blower ventilator extractor"
+     },
+     "params": {
+      "width": 90.71,
+      "height": 90.71
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductpart.damper",
+      "name": "Damper",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.33333",
+       "h*0.4",
+       "w*0.33333",
+       "-h*0.4",
+       "0",
+       "0",
+       "w*0.2",
+       "h*0.2",
+       "0"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11",
+        "style": {
+         "strokewidth": 3
+        }
+       },
+       {
+        "path": "E 12 13 14 15 16",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1
+         },
+         "strokewidth": 1.5
+        }
+       }
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "text": "Damper",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 34.02,
+       "height": 34.02
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":300,\"height\":300,\"length\":0,\"kind\":\"damper\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "valve flow control blade"
+     },
+     "params": {
+      "width": 34.02,
+      "height": 34.02
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductpart.stack",
+      "name": "Stack",
+      "data": [
+       "-w*0.28571",
+       "-h*0.32979",
+       "w*0.28571",
+       "-h*0.32979",
+       "w*0.28571",
+       "h*0.5",
+       "-w*0.28571",
+       "h*0.5",
+       "-w*0.5",
+       "-h*0.30851",
+       "w*0.5",
+       "-h*0.30851",
+       "0",
+       "-h*0.5"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11 L 12 13 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -7364430
+         },
+         "strokewidth": 0
+        }
+       }
+      ],
+      "texts": [
+       {
+        "text": "Stack",
+        "external": "left",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 47.62,
+       "height": 106.58
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":420,\"height\":940,\"length\":0,\"kind\":\"stack\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "chimney outlet discharge roof"
+     },
+     "params": {
+      "width": 47.62,
+      "height": 106.58
+     }
+    }
+   ]
+  }
+ ]
+}

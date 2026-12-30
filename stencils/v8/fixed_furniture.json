@@ -1,0 +1,686 @@
+{
+ "library": [
+  {
+   "name": "Fixed Furniture",
+   "id": "lekh.furniture",
+   "category": "Fixed Furniture",
+   "group": "Trades",
+   "objects": [
+    {
+     "template": {
+      "id": "lekh.furniture.wardrobe",
+      "name": "Wardrobe",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.46667",
+       "-h*0.01667",
+       "w*0.46667",
+       "-h*0.01667",
+       "-w*0.4",
+       "-h*0.31667",
+       "-w*0.38889",
+       "h*0.28333",
+       "-w*0.32",
+       "-h*0.31667",
+       "-w*0.30889",
+       "h*0.28333",
+       "-w*0.24",
+       "-h*0.31667",
+       "-w*0.22889",
+       "h*0.28333",
+       "-w*0.16",
+       "-h*0.31667",
+       "-w*0.14889",
+       "h*0.28333",
+       "-w*0.08",
+       "-h*0.31667",
+       "-w*0.06889",
+       "h*0.28333",
+       "0",
+       "-h*0.31667",
+       "w*0.01111",
+       "h*0.28333",
+       "w*0.08",
+       "-h*0.31667",
+       "w*0.09111",
+       "h*0.28333",
+       "w*0.16",
+       "-h*0.31667",
+       "w*0.17111",
+       "h*0.28333",
+       "w*0.24",
+       "-h*0.31667",
+       "w*0.25111",
+       "h*0.28333",
+       "w*0.32",
+       "-h*0.31667",
+       "w*0.33111",
+       "h*0.28333",
+       "w*0.4",
+       "-h*0.31667",
+       "w*0.41111",
+       "h*0.28333",
+       "-w*0.5",
+       "h*0.41667",
+       "w*0.5",
+       "h*0.41667",
+       "0",
+       "h*0.41667",
+       "0",
+       "h*0.5"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+       {
+        "path": "M 8 9 L 10 11 M 12 13 L 14 15 M 16 17 L 18 19 M 20 21 L 22 23 M 24 25 L 26 27 M 28 29 L 30 31 M 32 33 L 34 35 M 36 37 L 38 39 M 40 41 L 42 43 M 44 45 L 46 47 M 48 49 L 50 51 M 52 53 L 54 55",
+        "style": {
+         "strokepaint": {
+          "type": 2,
+          "color": -7432285
+         },
+         "strokewidth": 1
+        }
+       },
+       {
+        "path": "M 56 57 L 58 59 M 60 61 L 62 63",
+        "style": {
+         "strokewidth": 1
+        }
+       }
+      ],
+      "no_fill": "1 2",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 204.09,
+       "height": 68.03
+      },
+      "online": "pack",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":1800,\"height\":600,\"length\":0,\"kind\":\"wardrobe\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "closet clothes built-in"
+     },
+     "params": {
+      "width": 204.09,
+      "height": 68.03
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.furniture.cupboard",
+      "name": "Cupboard",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.38889",
+       "w*0.5",
+       "h*0.38889",
+       "0",
+       "h*0.38889",
+       "0",
+       "h*0.5"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+       {
+        "path": "M 8 9 L 10 11 M 12 13 L 14 15",
+        "style": {
+         "strokewidth": 1
+        }
+       },
+       {
+        "path": "M 0 1 L 10 11 M 2 3 L 8 9",
+        "style": {
+         "strokepaint": {
+          "type": 2,
+          "color": -7432285
+         },
+         "strokewidth": 1
+        }
+       }
+      ],
+      "no_fill": "1 2",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 113.39,
+       "height": 51.02
+      },
+      "online": "pack",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":1000,\"height\":450,\"length\":0,\"kind\":\"cupboard\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "cabinet storage unit"
+     },
+     "params": {
+      "width": 113.39,
+      "height": 51.02
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.furniture.shelves",
+      "name": "Shelves",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.16667",
+       "-h*0.5",
+       "-w*0.16667",
+       "h*0.5",
+       "w*0.16667",
+       "-h*0.5",
+       "w*0.16667",
+       "h*0.5"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+       {
+        "path": "M 8 9 L 10 11 M 12 13 L 14 15",
+        "style": {
+         "strokewidth": 1
+        }
+       },
+       {
+        "path": "M 6 7 L 8 9 M 10 11 L 12 13 M 14 15 L 2 3",
+        "style": {
+         "strokepaint": {
+          "type": 2,
+          "color": -7432285
+         },
+         "strokewidth": 1
+        }
+       }
+      ],
+      "no_fill": "1 2",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 136.06,
+       "height": 34.02
+      },
+      "online": "pack",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":1200,\"height\":300,\"length\":0,\"kind\":\"shelves\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "bookcase bookshelf shelf"
+     },
+     "params": {
+      "width": 136.06,
+      "height": 34.02
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.furniture.bench",
+      "name": "Built-in bench",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.24",
+       "h*0.09",
+       "w*0.46667",
+       "h*0.66",
+       "w*0.04",
+       "h*0.12",
+       "0",
+       "w*0.24",
+       "h*0.09"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+       {
+        "path": "R 8 9 10 11 12 13 14",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1446414
+         },
+         "strokewidth": 1.2
+        }
+       },
+       {
+        "path": "R 15 16 10 11 12 13 14",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1446414
+         },
+         "strokewidth": 1.2
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 170.08,
+       "height": 56.69
+      },
+      "online": "pack",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":1500,\"height\":500,\"length\":0,\"kind\":\"bench\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "seat window seat banquette"
+     },
+     "params": {
+      "width": 170.08,
+      "height": 56.69
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.furniture.desk",
+      "name": "Built-in desk",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.17857",
+       "-h*0.5",
+       "-w*0.17857",
+       "h*0.5",
+       "0",
+       "h*0.56667",
+       "0",
+       "h*0.36667",
+       "w*0.16071",
+       "h*0.36667",
+       "w*0.32143",
+       "h*0.36667",
+       "w*0.32143",
+       "h*0.56667"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+       {
+        "path": "M 8 9 L 10 11",
+        "style": {
+         "strokewidth": 1,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       },
+       {
+        "path": "M 12 13 Q 14 15 16 17 Q 18 19 20 21",
+        "style": {
+         "strokepaint": {
+          "type": 2,
+          "color": -7432285
+         },
+         "strokewidth": 1.2
+        }
+       }
+      ],
+      "no_fill": "1 2",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 158.74,
+       "height": 68.03
+      },
+      "online": "pack",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":1400,\"height\":600,\"length\":0,\"kind\":\"desk\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "worktop table office"
+     },
+     "params": {
+      "width": 158.74,
+      "height": 68.03
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.furniture.fireplace",
+      "name": "Fireplace",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.2",
+       "w*0.23333",
+       "h*0.2",
+       "w*0.16667",
+       "-h*0.3",
+       "-w*0.16667",
+       "-h*0.3",
+       "-w*0.23333",
+       "h*0.2",
+       "-w*0.5",
+       "h*0.2",
+       "-w*0.36667",
+       "h*0.2",
+       "w*0.36667",
+       "h*0.2",
+       "w*0.36667",
+       "h*0.5",
+       "-w*0.36667",
+       "h*0.5"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 L 8 9 L 10 11 L 12 13 L 14 15 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -2104344
+         }
+        }
+       },
+       {
+        "path": "M 16 17 L 18 19 L 20 21 L 22 23 Z",
+        "style": {
+         "strokewidth": 1.2
+        }
+       },
+       {
+        "path": "M 10 11 L 8 9 L 6 7 L 12 13 Z",
+        "style": {
+         "strokewidth": 1.2
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 170.08,
+       "height": 56.69
+      },
+      "online": "pack",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":1500,\"height\":500,\"length\":0,\"kind\":\"fireplace\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "chimney breast hearth stove"
+     },
+     "params": {
+      "width": 170.08,
+      "height": 56.69
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.furniture.radiator",
+      "name": "Radiator",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.4",
+       "-h*0.5",
+       "-w*0.4",
+       "h*0.5",
+       "-w*0.3",
+       "-h*0.5",
+       "-w*0.3",
+       "h*0.5",
+       "-w*0.2",
+       "-h*0.5",
+       "-w*0.2",
+       "h*0.5",
+       "-w*0.1",
+       "-h*0.5",
+       "-w*0.1",
+       "h*0.5",
+       "0",
+       "-h*0.5",
+       "0",
+       "h*0.5",
+       "w*0.1",
+       "-h*0.5",
+       "w*0.1",
+       "h*0.5",
+       "w*0.2",
+       "-h*0.5",
+       "w*0.2",
+       "h*0.5",
+       "w*0.3",
+       "-h*0.5",
+       "w*0.3",
+       "h*0.5",
+       "w*0.4",
+       "-h*0.5",
+       "w*0.4",
+       "h*0.5"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+       {
+        "path": "M 8 9 L 10 11 M 12 13 L 14 15 M 16 17 L 18 19 M 20 21 L 22 23 M 24 25 L 26 27 M 28 29 L 30 31 M 32 33 L 34 35 M 36 37 L 38 39 M 40 41 L 42 43",
+        "style": {
+         "strokewidth": 1
+        }
+       }
+      ],
+      "no_fill": "1",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 113.39,
+       "height": 11.34
+      },
+      "online": "pack",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":1000,\"height\":100,\"length\":0,\"kind\":\"radiator\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "heating heater"
+     },
+     "params": {
+      "width": 113.39,
+      "height": 11.34
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.furniture.column",
+      "name": "Column",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -2104344
+         }
+        }
+       },
+       {
+        "path": "M 0 1 L 4 5 M 2 3 L 6 7",
+        "style": {
+         "strokewidth": 1
+        }
+       }
+      ],
+      "no_fill": "1",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 34.02,
+       "height": 34.02
+      },
+      "online": "pack",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":300,\"height\":300,\"length\":0,\"kind\":\"column\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "pillar post support"
+     },
+     "params": {
+      "width": 34.02,
+      "height": 34.02
+     }
+    }
+   ]
+  }
+ ]
+}

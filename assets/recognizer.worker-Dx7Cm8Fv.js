@@ -1,1 +1,0 @@
-var e=`/assets/recognizer.worker-Cxc1MOVj.js`;export{e as default};
