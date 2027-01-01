@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="2f19aeceef">
+<html lang="en" data-host="web" data-input="mouse" data-apple="false" data-index-v="cd4784f5e1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -30,6 +30,10 @@
     <ul><li><a href="smart-draw.html">Smart Draw and shape recognition</a></li><li><a href="connecting.html">Connecting shapes and arrows</a></li><li><a href="editing-shapes.html">Selecting, styling and reshaping shapes</a></li><li><a href="text.html">Adding text</a></li><li><a href="shape-library.html">The Shape Library and custom libraries</a></li><li><a href="pages.html">Pages</a></li><li><a href="settings.html" aria-current="page">Board settings</a></li></ul>
     <h2>Whiteboarding</h2>
     <ul><li><a href="tools-panel.html">The Tools panel</a></li><li><a href="sticky-notes.html">Sticky notes</a></li><li><a href="banks.html">Sticky banks, story points, T-shirt sizes and tokens</a></li><li><a href="frames.html">Frames</a></li><li><a href="grids.html">Text grids and Container grids</a></li><li><a href="mind-maps.html">Mind maps</a></li><li><a href="org-charts.html">Org charts and user cards</a></li><li><a href="kanban.html">Kanban boards</a></li><li><a href="task-cards.html">Task cards and assignments</a></li><li><a href="poll.html">Polls</a></li><li><a href="voting.html">Dot voting</a></li><li><a href="timer.html">Timer</a></li><li><a href="code-blocks.html">Code blocks</a></li><li><a href="markdown-blocks.html">Markdown blocks</a></li><li><a href="locking.html">Locking objects</a></li></ul>
+    <h2>Drawing to size</h2>
+    <ul><li><a href="scale-drawings.html">Scale drawings</a></li><li><a href="walls-and-rooms.html">Walls and rooms</a></li><li><a href="lines-and-areas.html">Fences, gutters, pipes and areas</a></li><li><a href="photos-to-scale.html">Photos to scale</a></li><li><a href="lists-and-tables.html">Quotes, lists and schedules</a></li><li><a href="documents.html">Finished pages</a></li></ul>
+    <h2>Kinds of work</h2>
+    <ul><li><a href="gutter-quote.html">Example: a gutter quote from a photo</a></li><li><a href="window-survey.html">Example: a window survey</a></li><li><a href="fence-quote.html">Example: a fence quote and a market plan</a></li><li><a href="workshop-drawing.html">Example: a drawing for the workshop</a></li><li><a href="ducts-and-pipes.html">Example: ducts and pipes</a></li></ul>
     <h2>Collaboration</h2>
     <ul><li><a href="sharing.html">Sharing and roles</a></li><li><a href="comments.html">Comments</a></li><li><a href="mentions-inbox.html">@mentions, the inbox and e-mail</a></li><li><a href="live-editing.html">Working together live</a></li></ul>
     <h2>Reference</h2>
@@ -47,7 +51,7 @@
 <p>The <strong>Settings</strong> panel holds the settings of the board you are on and of Lekh on this device. Open
 it with the <strong>Settings</strong> button (the gear) in the top bar: on a large screen it is in the top left
 bar, after <strong>Pages</strong>; on a phone it is in the top right bar.</p>
-<div class="imgs"><figure><img src="img/settings/settings.webp" alt="The Settings panel open under the gear button: Canvas, Pencil, Connector, Screen Mode and Misc rows with arrows, then the Align Objects and Show Grid switches, both on, and the info button at the top" loading="lazy"></figure></div>
+<div class="imgs"><figure><img src="img/settings/settings.webp" alt="The Settings panel open under the gear button: Canvas, Pencil, Connector, Screen Mode, Misc and Date and time rows with arrows, then the Align Objects and Show Grid switches, both on, and the info button at the top" width="1280" height="844" loading="lazy"></figure></div>
 <p>The panel lists, in order:</p>
 <ol>
 <li><strong>Canvas</strong>: the size, margin, orientation, scaling and background of the current page.</li>
@@ -55,6 +59,7 @@ bar, after <strong>Pages</strong>; on a phone it is in the top right bar.</p>
 <li><strong>Connector</strong>: the line and arrowhead of new connections.</li>
 <li><strong>Screen Mode</strong>: light, dark or the system's choice.</li>
 <li><strong>Misc</strong>: drawing and text options.</li>
+<li><strong>Date and time</strong>: how Lekh writes dates and times.</li>
 <li><strong>Align Objects</strong> and <strong>Show Grid</strong>: two switches.</li>
 </ol>
 <p><span class="on-touch">Tap</span><span class="on-mouse">Click</span> a row with an arrow to open its screen, and the back arrow at the top to go back. The (i)
@@ -63,6 +68,7 @@ button at the top of the panel opens this page.</p>
 <ul>
 <li><strong>Canvas</strong>, <strong>Show Grid</strong> and the scaling are part of the <strong>board</strong>: everyone working on it sees
 the change, and <strong>Undo</strong> takes it back.</li>
+<li><strong>Date and time</strong> goes with your account, to all your devices.</li>
 <li>Everything else is a setting of <strong>Lekh on this device</strong>: it applies to every board you open here,
 and to no one else.</li>
 </ul>
@@ -96,6 +102,8 @@ scale. Turn on <strong>Enable</strong>, then set:</p>
 <p><strong>Grid Size</strong> shows the distance one grid step stands for. With scaling on, the positions and sizes
 of shapes are shown in that unit instead of points. <strong>Learn about scaling</strong> explains it in the app.
 Scaling applies to the whole board, not one page.</p>
+<p>To draw a room, a fence or a part and type its real lengths, use a
+<a href="scale-drawings.html">scale drawing</a>. It needs none of these settings.</p>
 <h3 id="background">Background</h3>
 <p>Picks the background colour of the current page.</p>
 <h2 id="pencil">Pencil</h2>
@@ -173,6 +181,11 @@ default is 15; any size above 0 and below 1000 is taken.</li>
 time you use them. This deletes those copies; they download again when needed, so it is safe. Not
 on the web.</li>
 </ul>
+<h2 id="date-and-time">Date and time</h2>
+<p>Choose how Lekh writes a <strong>Date</strong> and a <strong>Time</strong> on boards, in lists and on new documents.
+<strong>Automatic</strong> follows your region. The same setting is in <strong>My Account</strong>.</p>
+<p>On a <a href="documents.html">finished page</a> the month is always a word, so nobody mixes up day and month. A
+company can set one way for everyone.</p>
 <h2 id="align-objects">Align Objects</h2>
 <p>With <strong>Align Objects</strong> on (the default), a shape you move snaps to the edges and centres of the
 shapes around it, with a dashed guide line, or else to the grid. Resizing snaps the size to the
@@ -187,7 +200,7 @@ change. Press <strong>G</strong> to toggle it. It is not the same as a text grid
 settings.</li>
 <li>On a phone the <strong>Settings</strong> button is in the top right bar, next to <strong>Pages</strong>; the panel has the
 same rows.</li>
-<li>A setting of this device does not follow you to another device: set it there too.</li>
+<li>Apart from <strong>Date and time</strong>, a setting of this device does not follow you to another device: set it there too.</li>
 </ul>
 
     <nav class="prevnext" aria-label="Previous and next topic">

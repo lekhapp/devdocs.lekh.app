@@ -1,0 +1,1 @@
+import{p as e}from"./index.esm-D-_p5IbH.js";import{n as t}from"./BoardStore-_ZUgzmN6.js";var n=new WeakMap;function r(e){let r=n.get(e);return r===void 0&&(r=new t(null),n.set(e,r)),r}var i=null;function a(){return i??e.getPlatform()}export{a as n,r as t};
