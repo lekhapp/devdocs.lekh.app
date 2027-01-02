@@ -1,0 +1,1 @@
+var e=`document:details`,t=`document:field`,n=`document:drawings`,r=`document:tables`,i=`document:scale`,a=`document:paper`,o=`document:date`,s=`document:plan`,c={placement:`center`,margin:8};export{n as a,i as c,s as i,r as l,o as n,t as o,e as r,a as s,c as t};
