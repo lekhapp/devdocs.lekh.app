@@ -1,0 +1,1 @@
+var e=`/assets/recognizer.worker-CGVIRrsQ.js`;export{e as default};

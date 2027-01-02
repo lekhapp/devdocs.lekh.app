@@ -1,1 +1,0 @@
-var e=`/assets/recognizer.worker-BKzPfty3.js`;export{e as default};
